@@ -297,8 +297,10 @@ bool SATSolverDPLL::is_sat(Formula f)
   return DPLL(f) == Cat::satisfied;
 }
 
-bool check_difference(Formula F_base, vector<int> C_alvo, SATSolverDPLL &solver)
+bool check_difference(const Formula &F_base, const vector<int> &C_alvo, SATSolverDPLL &solver)
 {
+  Formula f = F_base;
+
   for (int i = 0; i < C_alvo.size(); i++)
   {
     int lit = C_alvo[i];
@@ -313,25 +315,15 @@ bool check_difference(Formula F_base, vector<int> C_alvo, SATSolverDPLL &solver)
       negated_lit = lit - 1;
     }
 
-    vector<int> clausula_unitaria;
-    clausula_unitaria.push_back(negated_lit);
-    F_base.clauses.push_back(clausula_unitaria);
+    f.clauses.push_back({negated_lit});
   }
 
-  F_base.recalculate_stats();
-  return solver.is_sat(F_base);
+  f.recalculate_stats();
+  return solver.is_sat(f);
 }
 
-bool check_equivalence(Formula f1, Formula f2, SATSolverDPLL &solver)
+bool check_equivalence(const Formula &f1, const Formula &f2, SATSolverDPLL &solver)
 {
-
-  int max_vars = f1.num_vars;
-  if (f2.num_vars > max_vars)
-  {
-    max_vars = f2.num_vars;
-  }
-  f1.num_vars = max_vars;
-  f2.num_vars = max_vars;
 
   // Testa F1 contra F2
   for (int i = 0; i < f2.clauses.size(); i++)
@@ -371,6 +363,10 @@ int main(int argc, char *argv[])
 
   Formula f1 = readCNF(file1);
   Formula f2 = readCNF(file2);
+
+  int max_vars = max(f1.num_vars, f2.num_vars);
+  f1.num_vars = max_vars;
+  f2.num_vars = max_vars;
 
   SATSolverDPLL solver;
 
