@@ -273,7 +273,7 @@ int SATSolverDPLL::DPLL(Formula f)
     new_f.literal_frequency[variavel_escolhida] = -1;
 
     int transform_result = apply_transform(new_f, variavel_escolhida);
-    
+
     if (transform_result == Cat::satisfied)
       return Cat::satisfied;
     if (transform_result == Cat::unsatisfied)
@@ -288,7 +288,7 @@ int SATSolverDPLL::DPLL(Formula f)
 
 bool SATSolverDPLL::is_sat(Formula &f)
 {
-  return DPLL(f) == Cat::satisfied;
+  return DPLL(std::move(f)) == Cat::satisfied;
 }
 
 bool check_difference(const Formula &F_base, const vector<int> &C_alvo, SATSolverDPLL &solver)
