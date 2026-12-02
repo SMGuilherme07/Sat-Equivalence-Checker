@@ -1,0 +1,20 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 42.91      1.21     1.21   567976     2.13     2.13  SATSolverDPLL::apply_transform(Formula&, int)
+ 31.56      2.10     0.89                             check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&)
+ 11.35      2.42     0.32   285160     1.12     1.12  std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*)
+  6.74      2.61     0.19   288633     0.66     4.85  SATSolverDPLL::unit_propagate(Formula&)
+  5.32      2.76     0.15   851057     0.18     0.18  std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&)
+  2.13      2.82     0.06                             _init
+  0.00      2.82     0.00   612000     0.00     0.00  void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&)
+  0.00      2.82     0.00   283976     0.00     4.93  SATSolverDPLL::DPLL(Formula)
+  0.00      2.82     0.00      612     0.00     0.00  void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<true>(char const*, unsigned long)
+  0.00      2.82     0.00      306     0.00     0.53  readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)
+  0.00      2.82     0.00      306     0.00     0.00  Formula::~Formula()
+  0.00      2.82     0.00      306     0.00     0.00  std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long)
+  0.00      2.82     0.00      153     0.00     0.00  check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+  0.00      2.82     0.00      153     0.00     0.00  std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::~vector()
+  0.00      2.82     0.00      153     0.00     0.00  frame_dummy

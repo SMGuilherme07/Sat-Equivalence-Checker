@@ -1,0 +1,898 @@
+reading file "resultados_heaptrack/enorme_omp/heaptrack_enorme_omp.gz" - please wait, this might take some time...
+Debuggee command was: ./solver_omp enorme/f1.cnf enorme/f2_equivalente.cnf
+finished reading file, now analyzing data:
+
+MOST CALLS TO ALLOCATION FUNCTIONS
+2014006 calls to allocation functions with 309.94K peak consumption from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(int&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+944000 calls with 76.92K peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+941000 calls with 0B peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+59000 calls with 0B peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:343
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+56000 calls with 960B peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+2000 calls with 8.00K peak consumption from:
+    int& std::vector<>::emplace_back<>(int&&)
+      at /usr/include/c++/15/bits/vector.tcc:123
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>::push_back(int&&)
+      at /usr/include/c++/15/bits/stl_vector.h:1434
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:133
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+  and 12006 from 23 other places
+
+4002 calls to allocation functions with 696.00K peak consumption from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+std::vector<>::_M_default_append(unsigned long)
+  at /usr/include/c++/15/bits/vector.tcc:845
+944 calls with 168.00K peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+944 calls with 432.00K peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+941 calls with 0B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+941 calls with 0B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+59 calls with 0B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:343
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+  and 173 from 5 other places
+
+15 calls to allocation functions with 5.28K peak consumption from
+__GI__dl_allocate_tls::allocate_dtv::calloc
+  at ../include/rtld-malloc.h:44
+  in /lib64/ld-linux-x86-64.so.2
+__GI__dl_allocate_tls::allocate_dtv
+  at ./elf/../elf/dl-tls.c:470
+__GI__dl_allocate_tls
+  at ./elf/../elf/dl-tls.c:722
+15 calls with 5.28K peak consumption from:
+    __pthread_create_2_1::allocate_stack
+      at ./nptl/allocatestack.c:568
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __pthread_create_2_1
+      at ./nptl/./nptl/pthread_create.c:680
+    0x13c0fa5fb1ba
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+4 calls to allocation functions with 432B peak consumption from
+0x13c0fa5e5cb4
+  in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+1 calls with 8B peak consumption from:
+    0x13c0fa5fd4be
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    0x13c0fa5e459b
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    call_init
+      at ./elf/dl-init.c:74
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init::call_init
+      at ./elf/dl-init.c:120
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init
+      at ./elf/./elf/dl-init.c:121
+    _dl_start_user
+      in /lib64/ld-linux-x86-64.so.2
+1 calls with 96B peak consumption from:
+    0x13c0fa5e44e3
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    0x13c0fa5e45b7
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    call_init
+      at ./elf/dl-init.c:74
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init::call_init
+      at ./elf/dl-init.c:120
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init
+      at ./elf/./elf/dl-init.c:121
+    _dl_start_user
+      in /lib64/ld-linux-x86-64.so.2
+1 calls with 192B peak consumption from:
+    0x13c0fa5fad41
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 136B peak consumption from:
+    0x13c0fa5fbd70
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+3 calls to allocation functions with 128B peak consumption from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+std::__cxx11::basic_string<>& std::vector<>::emplace_back<>(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/vector.tcc:123
+std::vector<>::push_back(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/stl_vector.h:1434
+main
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+3 calls with 128B peak consumption from:
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+2 calls to allocation functions with 26B peak consumption from
+void std::__cxx11::basic_string<>::_M_construct<>(char const*, unsigned long)
+  at /usr/include/c++/15/bits/basic_string.tcc:291
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 26B peak consumption from:
+    std::__cxx11::basic_string<>::basic_string(std::__cxx11::basic_string<> const&)
+      at /usr/include/c++/15/bits/basic_string.h:617
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:376
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 0B peak consumption from:
+    std::__cxx11::basic_string<>::basic_string(std::__cxx11::basic_string<> const&)
+      at /usr/include/c++/15/bits/basic_string.h:617
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+2 calls to allocation functions with 0B peak consumption from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Bvector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_bvector.h:685
+std::vector<>::_M_initialize(unsigned long)
+  at /usr/include/c++/15/bits/stl_bvector.h:1558
+std::vector<>::_M_initialize(unsigned long)
+  at /usr/include/c++/15/bits/stl_bvector.h:1554
+std::vector<>::vector(unsigned long, bool const&, std::allocator<> const&)
+  at /usr/include/c++/15/bits/stl_bvector.h:814
+readCNF(std::__cxx11::basic_string<>)
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:107
+1 calls with 0B peak consumption from:
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 0B peak consumption from:
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+2 calls to allocation functions with 0B peak consumption from
+std::basic_filebuf<>::_M_allocate_internal_buffer()
+  in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+1 calls with 0B peak consumption from:
+    std::basic_filebuf<>::open(char const*, std::_Ios_Openmode)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:345
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::basic_ifstream<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:745
+    std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:610
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 0B peak consumption from:
+    std::basic_filebuf<>::open(char const*, std::_Ios_Openmode)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:345
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::basic_ifstream<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:745
+    std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:610
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+2 calls to allocation functions with 0B peak consumption from
+std::__cxx11::basic_string<>::_M_mutate(unsigned long, unsigned long, char const*, unsigned long)
+  in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+1 calls with 0B peak consumption from:
+    std::__cxx11::basic_string<>::_M_append(char const*, unsigned long)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_istream<>& std::getline<>(std::basic_istream<>&, std::__cxx11::basic_string<>&, char)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_istream<>& std::getline<>(std::basic_istream<>&, std::__cxx11::basic_string<>&)
+      at /usr/include/c++/15/bits/basic_string.h:4407
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:80
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 0B peak consumption from:
+    std::__cxx11::basic_string<>::_M_append(char const*, unsigned long)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_istream<>& std::getline<>(std::basic_istream<>&, std::__cxx11::basic_string<>&, char)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_istream<>& std::getline<>(std::basic_istream<>&, std::__cxx11::basic_string<>&)
+      at /usr/include/c++/15/bits/basic_string.h:4407
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:80
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+2 calls to allocation functions with 0B peak consumption from
+_IO_new_fopen::__fopen_internal
+  at ./libio/iofopen.c:65
+  in /usr/lib/x86_64-linux-gnu/libc.so.6
+_IO_new_fopen
+  at ./libio/./libio/iofopen.c:86
+1 calls with 0B peak consumption from:
+    std::__basic_file<>::open(char const*, std::_Ios_Openmode, int)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(char const*, std::_Ios_Openmode)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:345
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::basic_ifstream<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:745
+    std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:610
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+1 calls with 0B peak consumption from:
+    std::__basic_file<>::open(char const*, std::_Ios_Openmode, int)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(char const*, std::_Ios_Openmode)
+      in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    std::basic_filebuf<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:345
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::basic_ifstream<>::open(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:745
+    std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
+      at /usr/include/c++/15/fstream:610
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+
+PEAK MEMORY CONSUMERS
+696.00K peak memory consumed over 4002 calls from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+std::vector<>::_M_default_append(unsigned long)
+  at /usr/include/c++/15/bits/vector.tcc:845
+432.00K consumed over 944 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+168.00K consumed over 944 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+48.00K consumed over 56 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+24.00K consumed over 1 calls from:
+    std::vector<>::resize(unsigned long)
+      at /usr/include/c++/15/bits/stl_vector.h:1146
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:106
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+24.00K consumed over 1 calls from:
+    std::vector<>::resize(unsigned long)
+      at /usr/include/c++/15/bits/stl_vector.h:1146
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:106
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:379
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+  and 0B from 5 other places
+
+309.94K peak memory consumed over 2014006 calls from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(int&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+76.92K consumed over 944000 calls from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+60.00K consumed over 944 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+60.00K consumed over 944 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+60.00K consumed over 944 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+8.00K consumed over 2000 calls from:
+    int& std::vector<>::emplace_back<>(int&&)
+      at /usr/include/c++/15/bits/vector.tcc:123
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>::push_back(int&&)
+      at /usr/include/c++/15/bits/stl_vector.h:1434
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:133
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:378
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+  and 45.02K from 23 other places
+
+73.73K peak memory consumed over 1 calls from
+0x13c0fa2bf8f6
+  in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+73.73K consumed over 1 calls from:
+    call_init
+      at ./elf/dl-init.c:74
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init::call_init
+      at ./elf/dl-init.c:120
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init
+      at ./elf/./elf/dl-init.c:121
+    _dl_start_user
+      in /lib64/ld-linux-x86-64.so.2
+
+5.28K peak memory consumed over 15 calls from
+__GI__dl_allocate_tls::allocate_dtv::calloc
+  at ../include/rtld-malloc.h:44
+  in /lib64/ld-linux-x86-64.so.2
+__GI__dl_allocate_tls::allocate_dtv
+  at ./elf/../elf/dl-tls.c:470
+__GI__dl_allocate_tls
+  at ./elf/../elf/dl-tls.c:722
+5.28K consumed over 15 calls from:
+    __pthread_create_2_1::allocate_stack
+      at ./nptl/allocatestack.c:568
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __pthread_create_2_1
+      at ./nptl/./nptl/pthread_create.c:680
+    0x13c0fa5fb1ba
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+432B peak memory consumed over 4 calls from
+0x13c0fa5e5cb4
+  in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+192B consumed over 1 calls from:
+    0x13c0fa5fad41
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+136B consumed over 1 calls from:
+    0x13c0fa5fbd70
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    GOMP_parallel
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:326
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:387
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+96B consumed over 1 calls from:
+    0x13c0fa5e44e3
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    0x13c0fa5e45b7
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    call_init
+      at ./elf/dl-init.c:74
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init::call_init
+      at ./elf/dl-init.c:120
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init
+      at ./elf/./elf/dl-init.c:121
+    _dl_start_user
+      in /lib64/ld-linux-x86-64.so.2
+8B consumed over 1 calls from:
+    0x13c0fa5fd4be
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    0x13c0fa5e459b
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    call_init
+      at ./elf/dl-init.c:74
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init::call_init
+      at ./elf/dl-init.c:120
+      in /lib64/ld-linux-x86-64.so.2
+    _dl_init
+      at ./elf/./elf/dl-init.c:121
+    _dl_start_user
+      in /lib64/ld-linux-x86-64.so.2
+
+128B peak memory consumed over 3 calls from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+std::__cxx11::basic_string<>& std::vector<>::emplace_back<>(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/vector.tcc:123
+std::vector<>::push_back(std::__cxx11::basic_string<>&&)
+  at /usr/include/c++/15/bits/stl_vector.h:1434
+main
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+128B consumed over 3 calls from:
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+26B peak memory consumed over 2 calls from
+void std::__cxx11::basic_string<>::_M_construct<>(char const*, unsigned long)
+  at /usr/include/c++/15/bits/basic_string.tcc:291
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+26B consumed over 1 calls from:
+    std::__cxx11::basic_string<>::basic_string(std::__cxx11::basic_string<> const&)
+      at /usr/include/c++/15/bits/basic_string.h:617
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:376
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+26B peak memory consumed over 1 calls from
+void std::__cxx11::basic_string<>::_M_construct<>(char const*, char const*, std::forward_iterator_tag)
+  at /usr/include/c++/15/bits/basic_string.tcc:235
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::__cxx11::basic_string<>::basic_string<>(char const*, std::allocator<> const&)
+  at /usr/include/c++/15/bits/basic_string.h:714
+main
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+26B consumed over 1 calls from:
+    __libc_start_call_main
+      at ../sysdeps/nptl/libc_start_call_main.h:59
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __libc_start_main_impl
+      at ../csu/libc-start.c:360
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    _start
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+
+
+MOST TEMPORARY ALLOCATIONS
+10302 temporary allocations of 2014006 allocations in total (0.51%) from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(int&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+5176 temporary allocations of 944000 allocations in total (0.55%) from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+5111 temporary allocations of 941000 allocations in total (0.54%) from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+9 temporary allocations of 1882 allocations in total (0.48%) from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:353
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+5 temporary allocations of 1888 allocations in total (0.26%) from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+1 temporary allocations of 944 allocations in total (0.11%) from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+  and 0B from 23 other places
+
+1 temporary allocations of 4002 allocations in total (0.02%) from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+std::vector<>::_M_default_append(unsigned long)
+  at /usr/include/c++/15/bits/vector.tcc:845
+1 temporary allocations of 944 allocations in total (0.11%) from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:335
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp
+    0x13c0fa5fab5e
+      in /usr/lib/x86_64-linux-gnu/libgomp.so.1
+    start_thread
+      at ./nptl/pthread_create.c:454
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+    __clone3
+      at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      in /usr/lib/x86_64-linux-gnu/libc.so.6
+  and 0B from 5 other places
+
+
+total runtime: 0.86s.
+calls to allocation functions: 2018043 (2346561/s)
+temporary memory allocations: 10303 (11980/s)
+peak heap memory consumption: 1.09M
+peak RSS (including heaptrack overhead): 11.69M
+total memory leaked: 9.81K

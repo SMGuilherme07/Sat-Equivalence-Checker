@@ -1,0 +1,1425 @@
+--------------------------------------------------------------------------------
+Profile data file 'resultados_callgrind/enorme_omp/callgrind.out' (creator: callgrind-3.26.0)
+--------------------------------------------------------------------------------
+I1 cache: 
+D1 cache: 
+LL cache: 
+Timerange: Basic block 0 - 279605274
+Trigger: Program termination
+Profiled target:  ./solver_omp enorme/f1.cnf enorme/f2_equivalente.cnf (PID 11571, part 1)
+Events recorded:  Ir
+Events shown:     Ir
+Event sort order: Ir
+Thresholds:       99
+Include dirs:     
+User annotated:   
+Auto-annotation:  on
+
+--------------------------------------------------------------------------------
+Ir                     
+--------------------------------------------------------------------------------
+1,319,556,564 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+Ir                      file:function
+--------------------------------------------------------------------------------
+1,293,768,958 (98.05%)  solver.cpp:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+1,137,015,126 (86.17%)  ./nptl/./nptl/pthread_create.c:start_thread [/usr/lib/x86_64-linux-gnu/libc.so.6]
+1,137,004,736 (86.17%)  ???:0x0000000000023a00 [/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0]
+  647,359,527 (49.06%)  /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1]
+  647,356,527 (49.06%)  solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.1] [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  646,527,631 (49.00%)  /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0]
+  646,524,631 (49.00%)  solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [clone ._omp_fn.0] [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  494,183,240 (37.45%)  /usr/include/c++/15/bits/stl_uninitialized.h:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&)
+  483,683,654 (36.66%)  /usr/include/c++/15/bits/stl_uninitialized.h:std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  401,625,654 (30.44%)  /usr/include/c++/15/bits/new_allocator.h:std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*)
+  401,334,105 (30.41%)  ???:0x00000000040023e0 [???]
+  398,956,754 (30.23%)  /usr/include/c++/15/bits/new_allocator.h:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&)
+  397,299,096 (30.11%)  ???:operator new(unsigned long) [/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35]
+  392,414,797 (29.74%)  ???:0x00000000040023f0 [???]
+  388,378,765 (29.43%)  ???:operator delete(void*, unsigned long) [/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35]
+  384,343,213 (29.13%)  ???:0x0000000004902540 [???]
+  380,306,564 (28.82%)  ???:operator delete(void*) [/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35]
+  376,270,524 (28.51%)  ???:0x0000000004902da0 [???]
+  372,233,613 (28.21%)  ./malloc/./malloc/malloc.c:free [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  365,011,872 (27.66%)  ???:0x0000000004902320 [???]
+  360,976,838 (27.36%)  ./malloc/./malloc/malloc.c:malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  324,446,393 (24.59%)  ./malloc/./malloc/malloc.c:__libc_malloc2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  294,711,025 (22.33%)  ./malloc/./malloc/malloc.c:_int_free_chunk [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  262,866,964 (19.92%)  solver.cpp:SATSolverDPLL::DPLL(Formula) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  262,808,964 (19.92%)  solver.cpp:SATSolverDPLL::unit_propagate(Formula&) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  243,970,416 (18.49%)  ./malloc/./malloc/malloc.c:_int_malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  237,176,802 (17.97%)  ./malloc/./malloc/malloc.c:_int_free_merge_chunk [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  226,648,988 (17.18%)  solver.cpp:SATSolverDPLL::apply_transform(Formula&, int) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  182,541,333 (13.83%)  ???:0x0000000000023340 [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+  180,596,571 (13.69%)  ???:(below main) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  180,596,559 (13.69%)  ./csu/../csu/libc-start.c:__libc_start_main@@GLIBC_2.34 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  180,596,388 (13.69%)  ./csu/../sysdeps/nptl/libc_start_call_main.h:(below main) [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  180,585,301 (13.69%)  /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:main
+  180,578,773 (13.68%)  solver.cpp:main [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  176,000,545 (13.34%)  solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+  176,000,485 (13.34%)  ???:0x00000000040024c0 [???]
+  176,000,481 (13.34%)  ???:GOMP_parallel [/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0]
+   88,178,020 ( 6.68%)  /usr/include/c++/15/bits/stl_vector.h:SATSolverDPLL::apply_transform(Formula&, int)
+   53,454,000 ( 4.05%)  /usr/include/c++/15/bits/stl_vector.h:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&)
+   47,652,030 ( 3.61%)  ./malloc/./malloc/malloc.c:_int_free_maybe_trim [/usr/lib/x86_64-linux-gnu/libc.so.6]
+   42,840,238 ( 3.25%)  ./malloc/./malloc/malloc.c:unlink_chunk.isra.0 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+   32,491,685 ( 2.46%)  ???:0x00000000040023b0 [???]
+   28,476,119 ( 2.16%)  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:__memcpy_avx_unaligned_erms [/usr/lib/x86_64-linux-gnu/libc.so.6]
+   24,000,000 ( 1.82%)  /usr/include/c++/15/bits/stl_vector.h:std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*)
+   15,167,068 ( 1.15%)  /usr/include/c++/15/bits/vector.tcc:std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) [/mnt/c/Users/guims/Desktop/Computacao Paralela/solver_omp]
+   15,042,000 ( 1.14%)  /usr/include/c++/15/bits/stl_algobase.h:std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&)
+   14,382,107 ( 1.09%)  ???:0x0000000000026b40 [/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0]
+   12,043,992 ( 0.91%)  /usr/include/c++/15/bits/stl_vector.h:SATSolverDPLL::unit_propagate(Formula&)
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp
+--------------------------------------------------------------------------------
+  No information has been collected for /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: solver.cpp
+--------------------------------------------------------------------------------
+Ir                  
+
+-- line 10 ----------------------------------------
+         .           enum Cat
+         .           {
+         .             satisfied,
+         .             unsatisfied,
+         .             normal,
+         .             completed
+         .           };
+         .           
+    12,016 ( 0.00%)  class Formula
+         .           {
+         .           public:
+         .             int num_vars;
+         .             vector<int> literals;
+         .             vector<int> literal_frequency;
+         .             vector<int> literal_polarity;
+         .             vector<vector<int>> clauses;
+         .           
+         2 ( 0.00%)    Formula() { num_vars = 0; }  
+         .           
+         .             void recalculate_stats()
+         .             {
+     4,006 ( 0.00%)      literal_frequency.assign(num_vars, 0);
+     4,004 ( 0.00%)      literal_polarity.assign(num_vars, 0);
+     4,004 ( 0.00%)      literals.assign(num_vars, -1);
+         .           
+ 4,018,006 ( 0.30%)      for (int i = 0; i < clauses.size(); i++)
+         .               {
+22,050,000 ( 1.67%)        for (int j = 0; j < clauses[i].size(); j++)
+         .                 {
+ 4,008,000 ( 0.30%)          int lit = clauses[i][j];
+16,032,000 ( 1.21%)          int var = lit / 2;
+         .           
+ 8,016,000 ( 0.61%)          literal_frequency[var]++;
+         .           
+         .                   if (lit % 2 == 0)
+         .                   {
+24,048,000 ( 1.82%)            literal_polarity[var]++;
+         .                   }
+         .                   else
+         .                   {
+         .                     literal_polarity[var]--;
+         .                   }
+         .                 }
+         .               }
+         .             }
+-- line 54 ----------------------------------------
+-- line 55 ----------------------------------------
+         .           };
+         .           
+         .           void erro(const string &msg){
+         .             cout << "Erro: " << msg << endl;
+         .             exit(1);
+         .           }
+         .           
+         .           Formula readCNF(string filename)
+        24 ( 0.00%)  {
+         .             ifstream file(filename);
+         4 ( 0.00%)    if (!file.is_open())
+         .             {
+         .               erro("não foi possível abrir o arquivo");
+         .             }
+         .           
+         .             Formula formula;
+         .             char c;
+         .             string s;
+         2 ( 0.00%)    int clause_count = -1;
+         .             bool header_found = false;
+         .           
+        34 ( 0.00%)    while (file >> c)
+     4,533 ( 0.00%)  => ???:0x0000000004002490 (4x)
+         .             {
+        12 ( 0.00%)      if (c == 'c')
+         .               {
+         .                 getline(file, s);
+         .               }
+         4 ( 0.00%)      else if (c == 'p')
+         .               {
+        10 ( 0.00%)        file >> s;
+     1,247 ( 0.00%)  => ???:0x0000000004002480 (2x)
+         .                 if(s!= "cnf"){
+         .                   erro("cabeçalho invalido");
+         .                 }
+        18 ( 0.00%)        if(!(file >> formula.num_vars>>clause_count)){
+     3,436 ( 0.00%)  => ???:0x0000000004002380 (4x)
+         .                   erro("cabeçalho invalido");
+         .                 }
+         .                 header_found = true;
+         .                 break;
+         .               }
+         .             }
+         .           
+         .             if(!header_found){
+         .               erro("cabeçalho invalido");
+         .             }
+         6 ( 0.00%)    if(formula.num_vars <=0){
+         .               erro("o numero de variaveis deve ser maior que 0");
+         .             }
+         6 ( 0.00%)    if(clause_count<=0){
+         .               erro("o numero de clausulas deve ser maior que 0");
+         .             }
+         .           
+         2 ( 0.00%)    formula.clauses.resize(clause_count);
+         2 ( 0.00%)    vector<bool> usada(formula.num_vars, false);
+         .             int vars_distintas=0;
+         .           
+    10,016 ( 0.00%)    for (int i = 0; i < clause_count; i++)
+         .             {
+         .               int literal;
+         .               bool terminou=false;
+    36,000 ( 0.00%)      while (file >> literal)
+ 3,043,175 ( 0.23%)  => ???:0x0000000004002380 (6,000x)
+         .               {
+    18,000 ( 0.00%)        if (literal == 0)
+         .                 {
+         .                   terminou=true;
+         .                   break;
+         .                 }
+    12,000 ( 0.00%)        int var = abs(literal);
+     8,000 ( 0.00%)        if(var>formula.num_vars){
+         .                   erro("numero de variaveis diferente do declarado");
+         .                 }
+    16,000 ( 0.00%)        if(!usada[var-1]){
+         .                   usada[var-1]=true;
+     2,000 ( 0.00%)          vars_distintas++;
+         .                 }
+         .           
+     8,000 ( 0.00%)        if(literal>0){
+     4,000 ( 0.00%)          formula.clauses[i].push_back(2*(var-1));
+         .                 }else{
+     6,000 ( 0.00%)          formula.clauses[i].push_back(2*(var-1)+1);
+         .                 }
+         .               }
+         .           
+         .               if(!terminou){
+         .                 erro("numero de clausulas diferente do declarado");
+         .               }
+         .             }
+         .               int extra;
+        12 ( 0.00%)      if(file>>extra){
+     1,420 ( 0.00%)  => ???:0x0000000004002380 (2x)
+         .                 erro("numero de clausulas diferente do declarado");
+         .               }
+         .           
+         4 ( 0.00%)      if(vars_distintas != formula.num_vars){
+         .                 erro("numero de variaveis diferente do declarado");
+         .               }
+         .           
+         .             file.close();
+         .             formula.recalculate_stats();
+         .             return formula;
+        24 ( 0.00%)  }
+         .           
+         .           class SATSolverDPLL
+         .           {
+         .           private:
+         .             int unit_propagate(Formula &f);
+         .             int DPLL(Formula f);
+         .             int apply_transform(Formula &f, int literal_to_apply);
+         .           
+         .           public:
+         .             bool is_sat(Formula &f);
+         .           };
+         .           
+         .           int SATSolverDPLL::unit_propagate(Formula &f)
+    14,000 ( 0.00%)  {
+         .             bool unit_clause_found;
+     4,000 ( 0.00%)    if (f.clauses.size() == 0)
+         .             {
+     2,000 ( 0.00%)      return Cat::satisfied;
+         .             }
+         .           
+         .             do
+         .             {
+         .               unit_clause_found = false;
+ 6,005,996 ( 0.46%)      for (int i = 0; i < f.clauses.size(); i++)
+         .               {
+ 6,005,996 ( 0.46%)        if (f.clauses[i].size() == 1)
+         .                 {
+         .                   unit_clause_found = true;
+     4,000 ( 0.00%)          int lit = f.clauses[i][0];
+    48,000 ( 0.00%)          f.literals[lit / 2] = lit % 2;
+     8,000 ( 0.00%)          f.literal_frequency[lit / 2] = -1;
+         .           
+    12,000 ( 0.00%)          int result = apply_transform(f, lit / 2);
+226,648,988 (17.18%)  => solver.cpp:SATSolverDPLL::apply_transform(Formula&, int) (4,000x)
+     8,000 ( 0.00%)          if (result == Cat::satisfied || result == Cat::unsatisfied)
+         .                   {
+         .                     return result;
+         .                   }
+         .                   break;
+         .                 }
+11,995,992 ( 0.91%)        else if (f.clauses[i].size() == 0)
+         .                 {
+         .                   return Cat::unsatisfied;
+         .                 }
+         .               }
+         .             } while (unit_clause_found);
+         .           
+         .             return Cat::normal;
+     8,000 ( 0.00%)  }
+         .           
+         .           int SATSolverDPLL::apply_transform(Formula &f, int literal_to_apply)
+    44,000 ( 0.00%)  {
+     4,000 ( 0.00%)    int value_to_apply = f.literals[literal_to_apply];
+         .           
+16,022,000 ( 1.21%)    for (int i = 0; i < f.clauses.size(); i++)
+         .             {
+23,980,000 ( 1.82%)      for (int j = 0; j < f.clauses[i].size(); j++)
+         .               {
+24,002,000 ( 1.82%)        if ((2 * literal_to_apply + value_to_apply) == f.clauses[i][j])
+         .                 {
+         .                   f.clauses.erase(f.clauses.begin() + i);
+         .                   i--;
+    18,000 ( 0.00%)          if (f.clauses.size() == 0)
+         .                   {
+         .                     return Cat::satisfied;
+         .                   }
+         .                   break;
+         .                 }
+63,936,000 ( 4.85%)        else if (f.clauses[i][j] / 2 == literal_to_apply)
+         .                 {
+         .                   f.clauses[i].erase(f.clauses[i].begin() + j);
+         .                   j--;
+    18,000 ( 0.00%)          if (f.clauses[i].size() == 0)
+         .                   {
+     2,000 ( 0.00%)            return Cat::unsatisfied;
+         .                   }
+         .                   break;
+         .                 }
+         .               }
+         .             }
+     2,000 ( 0.00%)    return Cat::normal;
+    32,000 ( 0.00%)  }
+         .           
+         .           int SATSolverDPLL::DPLL(Formula f)
+    24,000 ( 0.00%)  {
+     2,000 ( 0.00%)    int result = unit_propagate(f);
+262,808,964 (19.92%)  => solver.cpp:SATSolverDPLL::unit_propagate(Formula&) (2,000x)
+     4,000 ( 0.00%)    if (result == Cat::satisfied)
+         .               return Cat::satisfied;
+     4,000 ( 0.00%)    if (result == Cat::unsatisfied)
+     2,000 ( 0.00%)      return Cat::unsatisfied;
+         .           
+         .             int max_freq = -1;
+         .             int variavel_escolhida = 0;
+         .           
+         .             for (int k = 0; k < f.literal_frequency.size(); k++)
+         .             {
+         .               if (f.literal_frequency[k] > max_freq)
+         .               {
+-- line 250 ----------------------------------------
+-- line 279 ----------------------------------------
+         .               if (transform_result == Cat::unsatisfied)
+         .                 continue;
+         .           
+         .               if (DPLL(std::move(new_f)) == Cat::satisfied)
+         .                 return Cat::satisfied;
+         .             }
+         .           
+         .             return Cat::unsatisfied;
+    22,000 ( 0.00%)  }
+         .           
+         .           bool SATSolverDPLL::is_sat(Formula &f)
+         .           {
+    50,000 ( 0.00%)    return DPLL(std::move(f)) == Cat::satisfied;
+262,866,964 (19.92%)  => solver.cpp:SATSolverDPLL::DPLL(Formula) (2,000x)
+         .           }
+         .           
+         .           bool check_difference(const Formula &F_base, const vector<int> &C_alvo, SATSolverDPLL &solver)
+    22,000 ( 0.00%)  {
+         .             Formula f = F_base;
+         .           
+    12,000 ( 0.00%)    for (int i = 0; i < C_alvo.size(); i++)
+         .             {
+     4,000 ( 0.00%)      int lit = C_alvo[i];
+         .               int negated_lit;
+         .           
+         .               if (lit % 2 == 0)
+         .               {
+    20,000 ( 0.00%)        negated_lit = lit + 1;
+         .               }
+         .               else
+         .               {
+         .                 negated_lit = lit - 1;
+         .               }
+         .           
+         .               f.clauses.push_back({negated_lit});
+         .             }
+         .           
+         .             f.recalculate_stats();
+         .             return solver.is_sat(f);
+    24,000 ( 0.00%)  }
+         .           
+         .           bool check_equivalence(const Formula &f1, const Formula &f2, SATSolverDPLL &solver)
+        14 ( 0.00%)  {
+         .           
+         1 ( 0.00%)    bool found = false;
+         .           
+         1 ( 0.00%)    int n2 = f2.clauses.size();
+         .             
+    16,521 ( 0.00%)    #pragma omp parallel for schedule(dynamic)
+175,418,903 (13.29%)  => ???:0x00000000040024c0 (1x)
+         .             // Testa F1 contra F2
+         .             for (int i = 0; i < n2; i++)
+         .             {
+         .               bool ja_achou;
+     2,000 ( 0.00%)      #pragma omp atomic read
+         .               ja_achou = found;
+     2,000 ( 0.00%)      if (ja_achou) continue;
+         .           
+     5,000 ( 0.00%)      if (check_difference(f1, f2.clauses[i], solver))
+646,468,531 (48.99%)  => solver.cpp:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (1,000x)
+         .               {
+         .                 #pragma omp atomic write
+         .                 found = true;
+         .               }
+         .             }
+         3 ( 0.00%)    if (found) return false;
+         .           
+         2 ( 0.00%)    int n1 = f1.clauses.size();
+   581,582 ( 0.04%)  => ???:0x00000000040024c0 (1x)
+    16,517 ( 0.00%)    #pragma omp parallel for schedule(dynamic)
+    28,985 ( 0.00%)  => ???:0x0000000004002470 (1,000x)
+     1,223 ( 0.00%)  => ???:0x0000000004002500 (16x)
+       380 ( 0.00%)  => ???:0x0000000004002350 (16x)
+         .             // Testa F2 contra F1
+         .             for (int i = 0; i < n1; i++)
+         .             {
+         .               bool ja_achou;
+     2,000 ( 0.00%)      #pragma omp atomic read
+         .               ja_achou = found;
+     2,000 ( 0.00%)      if (ja_achou) continue;
+         .           
+     5,000 ( 0.00%)      if (check_difference(f2, f1.clauses[i], solver))
+647,300,427 (49.05%)  => solver.cpp:check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (1,000x)
+         .               {
+         .                 #pragma omp atomic write
+         .                 found = true;
+         .               }
+         .             }
+         .           
+         2 ( 0.00%)    return !found;
+        11 ( 0.00%)  }
+         .           
+         .           int main(int argc, char *argv[])
+        11 ( 0.00%)  {
+         3 ( 0.00%)    if(argc!=3){
+         .               cout<<"Uso: "<<argv[0]<<"<arquivo1.cnf> <arquivo2.cnf>" << endl;
+         .               return 1;
+         .             }
+         .             vector<string> argumentos;
+         9 ( 0.00%)    for (int i = 0; i < argc; i++)
+         .             {
+         3 ( 0.00%)      argumentos.push_back(argv[i]);
+         .             }
+         .           
+         .             string file1 = argumentos[1];
+         .             string file2 = argumentos[2];
+         .           
+         4 ( 0.00%)    Formula f1 = readCNF(file1);
+ 2,089,380 ( 0.16%)  => solver.cpp:readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (1x)
+         4 ( 0.00%)    Formula f2 = readCNF(file2);
+ 2,067,598 ( 0.16%)  => solver.cpp:readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (1x)
+         .           
+         .             int max_vars = max(f1.num_vars, f2.num_vars);
+         1 ( 0.00%)    f1.num_vars = max_vars;
+         1 ( 0.00%)    f2.num_vars = max_vars;
+         .           
+         .             SATSolverDPLL solver;
+         .           
+         6 ( 0.00%)    if (check_equivalence(f1, f2, solver) == true)
+176,000,545 (13.34%)  => solver.cpp:check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (1x)
+         .             {
+         4 ( 0.00%)      cout << "Iguais (Equivalentes)" << endl;
+     5,189 ( 0.00%)  => ???:0x00000000040023d0 (1x)
+         .             }
+         .             else
+         .             {
+         .               cout << "Diferentes" << endl;
+         .             }
+         .           
+         1 ( 0.00%)    return 0;
+        21 ( 0.00%)  }   415,731 ( 0.03%)  => solver.cpp:Formula::~Formula() (2x)
+       262 ( 0.00%)  => /usr/include/c++/15/bits/stl_vector.h:std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::~vector() (1x)
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/c++/15/bits/new_allocator.h
+--------------------------------------------------------------------------------
+Ir                 
+
+-- line 143 ----------------------------------------
+        .           #if __cpp_aligned_new && __cplusplus >= 201103L
+        .           	if (alignof(_Tp) > __STDCPP_DEFAULT_NEW_ALIGNMENT__)
+        .           	  {
+        .           	    std::align_val_t __al = std::align_val_t(alignof(_Tp));
+        .           	    return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp),
+        .           							   __al));
+        .           	  }
+        .           #endif
+6,068,084 ( 0.46%)  	return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp)));
+    1,846 ( 0.00%)  => ???:0x00000000040023e0 (6x)
+        .                 }
+        .           
+        .                 // __p is not permitted to be a null pointer.
+        .                 void
+        .                 deallocate(_Tp* __p, size_type __n __attribute__ ((__unused__)))
+        .                 {
+        .           #if __cpp_sized_deallocation
+        .           # define _GLIBCXX_SIZED_DEALLOC(p, n) (p), (n) * sizeof(_Tp)
+-- line 159 ----------------------------------------
+-- line 164 ----------------------------------------
+        .           #if __cpp_aligned_new && __cplusplus >= 201103L
+        .           	if (alignof(_Tp) > __STDCPP_DEFAULT_NEW_ALIGNMENT__)
+        .           	  {
+        .           	    _GLIBCXX_OPERATOR_DELETE(_GLIBCXX_SIZED_DEALLOC(__p, __n),
+        .           				     std::align_val_t(alignof(_Tp)));
+        .           	    return;
+        .           	  }
+        .           #endif
+2,036,027 ( 0.15%)  	_GLIBCXX_OPERATOR_DELETE(_GLIBCXX_SIZED_DEALLOC(__p, __n));
+      218 ( 0.00%)  => ???:0x00000000040023f0 (2x)
+        .                 }
+        .           
+        .           #undef _GLIBCXX_SIZED_DEALLOC
+        .           #undef _GLIBCXX_OPERATOR_DELETE
+        .           #undef _GLIBCXX_OPERATOR_NEW
+        .           
+        .           #if __cplusplus <= 201703L
+        .                 __attribute__((__always_inline__))
+-- line 180 ----------------------------------------
+-- line 183 ----------------------------------------
+        .                 { return _M_max_size(); }
+        .           
+        .           #if __cplusplus >= 201103L
+        .                 template<typename _Up, typename... _Args>
+        .           	__attribute__((__always_inline__))
+        .           	void
+        .           	construct(_Up* __p, _Args&&... __args)
+        .           	noexcept(__is_nothrow_new_constructible<_Up, _Args...>)
+    8,000 ( 0.00%)  	{ ::new((void *)__p) _Up(std::forward<_Args>(__args)...); }
+        .           
+        .                 template<typename _Up>
+        .           	__attribute__((__always_inline__))
+        .           	void
+        .           	destroy(_Up* __p)
+        .           	noexcept(std::is_nothrow_destructible<_Up>::value)
+        .           	{ __p->~_Up(); }
+        .           #else
+-- line 199 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/c++/15/bits/stl_uninitialized.h
+--------------------------------------------------------------------------------
+Ir                  
+
+-- line 106 ----------------------------------------
+         .               };
+         .           
+         .             template<typename _ForwardIterator>
+         .               struct _UninitDestroyGuard<_ForwardIterator, void>
+         .               {
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 explicit
+         .                 _UninitDestroyGuard(_ForwardIterator& __first)
+     6,000 ( 0.00%)        : _M_first(__first), _M_cur(__builtin_addressof(__first))
+         .                 { }
+         .           
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 ~_UninitDestroyGuard()
+         .                 {
+         .           	if (__builtin_expect(_M_cur != 0, 0))
+         .           	  std::_Destroy(_M_first, *_M_cur);
+         .                 }
+-- line 122 ----------------------------------------
+-- line 132 ----------------------------------------
+         .               };
+         .           
+         .             // This is the default implementation of std::uninitialized_copy.
+         .             // This can be used with C++20 iterators and non-common ranges.
+         .             template<typename _InputIterator, typename _Sentinel,
+         .           	   typename _ForwardIterator>
+         .               _GLIBCXX20_CONSTEXPR
+         .               _ForwardIterator
+    22,000 ( 0.00%)      __do_uninit_copy(_InputIterator __first, _Sentinel __last,
+         .           		     _ForwardIterator __result)
+         .               {
+         .                 _UninitDestroyGuard<_ForwardIterator> __guard(__result);
+10,010,000 ( 0.76%)        for (; __first != __last; ++__first, (void)++__result)
+         .           	std::_Construct(std::__addressof(*__result), *__first);
+         .                 __guard.release();
+         .                 return __result;
+    20,000 ( 0.00%)      }
+         .           
+         .           #if __cplusplus < 201103L
+         .           
+         .             // True if we can unwrap _Iter to get a pointer by using std::__niter_base.
+         .             template<typename _Iter,
+         .           	   typename _Base = __decltype(std::__niter_base(*(_Iter*)0))>
+         .               struct __unwrappable_niter
+         .               { enum { __value = false }; };
+-- line 156 ----------------------------------------
+-- line 258 ----------------------------------------
+         .                 using _ValT = typename iterator_traits<_ForwardIterator>::value_type;
+         .           
+         .           #if __glibcxx_raw_memory_algorithms >= 202411L // >= C++26
+         .                 if consteval {
+         .           	return std::__do_uninit_copy(__first, __last, __result);
+         .                 }
+         .           #endif
+         .                 if constexpr (!__is_trivially_constructible(_ValT, decltype(*__first)))
+     8,000 ( 0.00%)  	return std::__do_uninit_copy(__first, __last, __result);
+483,683,654 (36.66%)  => /usr/include/c++/15/bits/stl_uninitialized.h:std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (2,000x)
+         .                 else if constexpr (__memcpyable<_Dest, _Src>::__value)
+         .           	{
+         .           	  ptrdiff_t __n = __last - __first;
+ 4,000,000 ( 0.30%)  	  if (__n > 0) [[__likely__]]
+         .           	    {
+         .           	      using _ValT = typename remove_pointer<_Src>::type;
+ 6,022,000 ( 0.46%)  	      __builtin_memcpy(std::__niter_base(__result),
+ 2,457,586 ( 0.19%)  => ???:0x00000000040023b0 (6,000x)
+         .           			       std::__niter_base(__first),
+         .           			       __n * sizeof(_ValT));
+ 2,000,000 ( 0.15%)  	      __result += __n;
+         .           	    }
+         .           	  return __result;
+         .           	}
+         .           #if __cpp_lib_concepts
+         .                 else if constexpr (contiguous_iterator<_ForwardIterator>
+         .           			   && contiguous_iterator<_InputIterator>)
+         .           	{
+         .           	  using _DestPtr = decltype(std::to_address(__result));
+-- line 284 ----------------------------------------
+-- line 461 ----------------------------------------
+         .                 if constexpr (is_integral<_Size>::value)
+         .           	// Loop will never terminate if __n is negative.
+         .           	__glibcxx_assert(__n >= 0);
+         .                 else if constexpr (is_floating_point<_Size>::value)
+         .           	// Loop will never terminate if __n is not an integer.
+         .           	__glibcxx_assert(__n >= 0 && static_cast<size_t>(__n) == __n);
+         .           #pragma GCC diagnostic pop
+         .           #endif
+     9,006 ( 0.00%)        for (; __n--; ++__first)
+         .           	std::_Construct(std::__addressof(*__first), __x);
+         .                 __guard.release();
+         .                 return __first;
+         .               }
+         .           
+         .           #if __cplusplus < 201103L
+         .             // Use template specialization for C++98 when 'if constexpr' can't be used.
+         .             template<bool _CanMemset>
+-- line 477 ----------------------------------------
+-- line 867 ----------------------------------------
+         .               struct __uninitialized_default_n_1
+         .               {
+         .                 template<typename _ForwardIterator, typename _Size>
+         .           	_GLIBCXX20_CONSTEXPR
+         .                   static _ForwardIterator
+         .                   __uninit_default_n(_ForwardIterator __first, _Size __n)
+         .                   {
+         .           	  _UninitDestroyGuard<_ForwardIterator> __guard(__first);
+     6,000 ( 0.00%)  	  for (; __n > 0; --__n, (void) ++__first)
+         .           	    std::_Construct(std::__addressof(*__first));
+         .           	  __guard.release();
+         .           	  return __first;
+         .           	}
+         .               };
+         .           
+         .             template<>
+         .               struct __uninitialized_default_n_1<true>
+-- line 883 ----------------------------------------
+-- line 1307 ----------------------------------------
+         .           					       __alloc)))
+         .               {
+         .                 typedef typename iterator_traits<_InputIterator>::value_type
+         .           	_ValueType;
+         .                 typedef typename iterator_traits<_ForwardIterator>::value_type
+         .           	_ValueType2;
+         .                 static_assert(std::is_same<_ValueType, _ValueType2>::value,
+         .           	  "relocation is only possible for values of the same type");
+     6,005 ( 0.00%)        _ForwardIterator __cur = __result;
+ 8,006,024 ( 0.61%)        for (; __first != __last; ++__first, (void)++__cur)
+         .           	std::__relocate_object_a(std::__addressof(*__cur),
+         .           				 std::__addressof(*__first), __alloc);
+         .                 return __cur;
+         .               }
+         .           
+         .           #if _GLIBCXX_HOSTED
+         .             template <typename _Tp, typename _Up>
+         .               _GLIBCXX20_CONSTEXPR
+         .               inline __enable_if_t<std::__is_bitwise_relocatable<_Tp>::value, _Tp*>
+         .               __relocate_a_1(_Tp* __first, _Tp* __last,
+         .           		   _Tp* __result,
+         .           		   [[__maybe_unused__]] allocator<_Up>& __alloc) noexcept
+         .               {
+         .                 ptrdiff_t __count = __last - __first;
+     8,000 ( 0.00%)        if (__count > 0)
+         .           	{
+         .           #ifdef __cpp_lib_is_constant_evaluated
+         .           	  if (std::is_constant_evaluated())
+         .           	    {
+         .           	      // Can't use memcpy. Wrap the pointer so that __relocate_a_1
+         .           	      // resolves to the non-trivial overload above.
+         .           	      __gnu_cxx::__normal_iterator<_Tp*, void> __out(__result);
+         .           	      __out = std::__relocate_a_1(__first, __last, __out, __alloc);
+         .           	      return __out.base();
+         .           	    }
+         .           #endif
+     8,000 ( 0.00%)  	  __builtin_memcpy(__result, __first, __count * sizeof(_Tp));
+    34,000 ( 0.00%)  => ???:0x00000000040023b0 (2,000x)
+         .           	}
+         .                 return __result + __count;
+         .               }
+         .           #endif
+         .           
+         .             template <typename _InputIterator, typename _ForwardIterator,
+         .           	    typename _Allocator>
+         .               _GLIBCXX20_CONSTEXPR
+-- line 1351 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/c++/15/bits/stl_vector.h
+--------------------------------------------------------------------------------
+Ir                  
+
+-- line 98 ----------------------------------------
+         .                 struct _Vector_impl_data
+         .                 {
+         .           	pointer _M_start;
+         .           	pointer _M_finish;
+         .           	pointer _M_end_of_storage;
+         .           
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	_Vector_impl_data() _GLIBCXX_NOEXCEPT
+ 6,008,043 ( 0.46%)  	: _M_start(), _M_finish(), _M_end_of_storage()
+         .           	{ }
+         .           
+         .           #if __cplusplus >= 201103L
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	_Vector_impl_data(_Vector_impl_data&& __x) noexcept
+ 4,008,000 ( 0.30%)  	: _M_start(__x._M_start), _M_finish(__x._M_finish),
+ 4,004,000 ( 0.30%)  	  _M_end_of_storage(__x._M_end_of_storage)
+         .           	{ __x._M_start = __x._M_finish = __x._M_end_of_storage = pointer(); }
+         .           #endif
+         .           
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	void
+         .           	_M_copy_data(_Vector_impl_data const& __x) _GLIBCXX_NOEXCEPT
+         .           	{
+ 8,028,014 ( 0.61%)  	  _M_start = __x._M_start;
+         6 ( 0.00%)  	  _M_finish = __x._M_finish;
+ 8,016,014 ( 0.61%)  	  _M_end_of_storage = __x._M_end_of_storage;
+         .           	}
+         .           
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	void
+         .           	_M_swap_data(_Vector_impl_data& __x) _GLIBCXX_NOEXCEPT
+         .           	{
+         .           	  // Do not use std::swap(_M_start, __x._M_start), etc as it loses
+         .           	  // information used by TBAA.
+-- line 131 ----------------------------------------
+-- line 368 ----------------------------------------
+         .                 : _M_impl(_Tp_alloc_type(__a), std::move(__x._M_impl))
+         .                 { }
+         .           #endif
+         .           
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 ~_Vector_base() _GLIBCXX_NOEXCEPT
+         .                 {
+         .           	_M_deallocate(_M_impl._M_start,
+ 6,028,027 ( 0.46%)  		      _M_impl._M_end_of_storage - _M_impl._M_start);
+         .                 }
+         .           
+         .               public:
+         .                 _Vector_impl _M_impl;
+         .           
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 pointer
+         .                 _M_allocate(size_t __n)
+         .                 {
+         .           	typedef __gnu_cxx::__alloc_traits<_Tp_alloc_type> _Tr;
+ 2,024,000 ( 0.15%)  	return __n != 0 ? _Tr::allocate(_M_impl, __n) : pointer();
+         .                 }
+         .           
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+     6,000 ( 0.00%)        _M_deallocate(pointer __p, size_t __n)
+         .                 {
+         .           	typedef __gnu_cxx::__alloc_traits<_Tp_alloc_type> _Tr;
+ 8,036,034 ( 0.61%)  	if (__p)
+         .           	  _Tr::deallocate(_M_impl, __p, __n);
+         .                 }
+         .           
+         .               protected:
+         .           
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 _M_create_storage(size_t __n)
+         .                 {
+ 6,000,000 ( 0.45%)  	this->_M_impl._M_start = this->_M_allocate(__n);
+         .           	this->_M_impl._M_finish = this->_M_impl._M_start;
+ 4,018,012 ( 0.30%)  	this->_M_impl._M_end_of_storage = this->_M_impl._M_start + __n;
+         .                 }
+         .           
+         .           #if __glibcxx_containers_ranges // C++ >= 23
+         .                 // Called by insert_range, and indirectly by assign_range, append_range.
+         .                 // Initializes new elements in storage at __ptr and updates __ptr to
+         .                 // point after the last new element.
+         .                 // Provides strong exception safety guarantee.
+         .                 // Requires [ptr, ptr+distance(rg)) is a valid range.
+-- line 415 ----------------------------------------
+-- line 627 ----------------------------------------
+         .                  *  The newly-created %vector uses a copy of the allocator object used
+         .                  *  by @a __x (unless the allocator traits dictate a different object).
+         .                  */
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 vector(const vector& __x)
+         .                 : _Base(__x.size(),
+         .           	_Alloc_traits::_S_select_on_copy(__x._M_get_Tp_allocator()))
+         .                 {
+ 2,000,000 ( 0.15%)  	this->_M_impl._M_finish =
+         .           	  std::__uninitialized_copy_a(__x.begin(), __x.end(),
+         .           				      this->_M_impl._M_start,
+         .           				      _M_get_Tp_allocator());
+         .                 }
+         .           
+         .           #if __cplusplus >= 201103L
+         .                 /**
+         .                  *  @brief  %Vector move constructor.
+-- line 643 ----------------------------------------
+-- line 792 ----------------------------------------
+         .           
+         .                 /**
+         .                  *  The dtor only erases the elements, and note that if the
+         .                  *  elements themselves are pointers, the pointed-to memory is
+         .                  *  not touched in any way.  Managing the pointer is the user's
+         .                  *  responsibility.
+         .                  */
+         .                 _GLIBCXX20_CONSTEXPR
+         5 ( 0.00%)        ~vector() _GLIBCXX_NOEXCEPT
+         .                 {
+         6 ( 0.00%)  	std::_Destroy(this->_M_impl._M_start, this->_M_impl._M_finish,
+         .           		      _M_get_Tp_allocator());
+         .           	_GLIBCXX_ASAN_ANNOTATE_BEFORE_DEALLOC;
+         3 ( 0.00%)        }
+         .           
+         .                 /**
+         .                  *  @brief  %Vector assignment operator.
+         .                  *  @param  __x  A %vector of identical element and allocator types.
+         .                  *
+         .                  *  All the elements of @a __x are copied, but any unused capacity in
+         .                  *  @a __x will not be copied.
+         .                  *
+-- line 813 ----------------------------------------
+-- line 868 ----------------------------------------
+         .                  *  This function fills a %vector with @a __n copies of the given
+         .                  *  value.  Note that the assignment completely changes the
+         .                  *  %vector and that the resulting %vector's size is the same as
+         .                  *  the number of elements assigned.
+         .                  */
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 assign(size_type __n, const value_type& __val)
+    82,016 ( 0.01%)        { _M_fill_assign(__n, __val); }
+    17,068 ( 0.00%)  => /usr/include/c++/15/bits/vector.tcc:std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (6x)
+         .           
+         .                 /**
+         .                  *  @brief  Assigns a range to a %vector.
+         .                  *  @param  __first  An input iterator.
+         .                  *  @param  __last   An input iterator.
+         .                  *
+         .                  *  This function fills a %vector with copies of the elements in the
+         .                  *  range [__first,__last).
+-- line 884 ----------------------------------------
+-- line 1109 ----------------------------------------
+         .                 crend() const noexcept
+         .                 { return const_reverse_iterator(begin()); }
+         .           #endif
+         .           
+         .                 // [23.2.4.2] capacity
+         .                 /**  Returns the number of elements in the %vector.  */
+         .                 _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+         .                 size_type
+ 4,012,000 ( 0.30%)        size() const _GLIBCXX_NOEXCEPT
+         .                 {
+70,266,064 ( 5.32%)  	ptrdiff_t __dif = this->_M_impl._M_finish - this->_M_impl._M_start;
+     4,000 ( 0.00%)  	if (__dif < 0)
+         .           	   __builtin_unreachable ();
+ 6,014,002 ( 0.46%)  	return size_type(__dif);
+         .                 }
+         .           
+         .                 /**  Returns the size() of the largest possible %vector.  */
+         .                 _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+         .                 size_type
+         .                 max_size() const _GLIBCXX_NOEXCEPT
+         .                 { return _S_max_size(_M_get_Tp_allocator()); }
+         .           
+-- line 1130 ----------------------------------------
+-- line 1137 ----------------------------------------
+         .                  *  number of elements.  If the number is smaller than the
+         .                  *  %vector's current size the %vector is truncated, otherwise
+         .                  *  default constructed elements are appended.
+         .                  */
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 resize(size_type __new_size)
+         .                 {
+         4 ( 0.00%)  	if (__new_size > size())
+         6 ( 0.00%)  	  _M_default_append(__new_size - size());
+    10,542 ( 0.00%)  => /usr/include/c++/15/bits/vector.tcc:std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (2x)
+         .           	else if (__new_size < size())
+         .           	  _M_erase_at_end(this->_M_impl._M_start + __new_size);
+         .                 }
+         .           
+         .                 /**
+         .                  *  @brief  Resizes the %vector to the specified number of elements.
+         .                  *  @param  __new_size  Number of elements the %vector should contain.
+         .                  *  @param  __x  Data with which new elements should be populated.
+-- line 1154 ----------------------------------------
+-- line 1202 ----------------------------------------
+         .                 /**
+         .                  *  Returns the total number of elements that the %vector can
+         .                  *  hold before needing to allocate more memory.
+         .                  */
+         .                 _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+         .                 size_type
+         .                 capacity() const _GLIBCXX_NOEXCEPT
+         .                 {
+    12,012 ( 0.00%)  	ptrdiff_t __dif = this->_M_impl._M_end_of_storage
+    12,012 ( 0.00%)  			  - this->_M_impl._M_start;
+         .           	if (__dif < 0)
+         .           	   __builtin_unreachable ();
+         .           	return size_type(__dif);
+         .                 }
+         .           
+         .                 /**
+         .                  *  Returns true if the %vector is empty.  (Thus begin() would
+         .                  *  equal end().)
+-- line 1219 ----------------------------------------
+-- line 1256 ----------------------------------------
+         .                  *  out_of_range lookups are not defined. (For checked lookups
+         .                  *  see at().)
+         .                  */
+         .                 _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+         .                 reference
+         .                 operator[](size_type __n) _GLIBCXX_NOEXCEPT
+         .                 {
+         .           	__glibcxx_requires_subscript(__n);
+24,048,000 ( 1.82%)  	return *(this->_M_impl._M_start + __n);
+         .                 }
+         .           
+         .                 /**
+         .                  *  @brief  Subscript access to the data contained in the %vector.
+         .                  *  @param __n The index of the element for which data should be
+         .                  *  accessed.
+         .                  *  @return  Read-only (constant) reference to data.
+         .                  *
+-- line 1272 ----------------------------------------
+-- line 1275 ----------------------------------------
+         .                  *  out_of_range lookups are not defined. (For checked lookups
+         .                  *  see at().)
+         .                  */
+         .                 _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+         .                 const_reference
+         .                 operator[](size_type __n) const _GLIBCXX_NOEXCEPT
+         .                 {
+         .           	__glibcxx_requires_subscript(__n);
+     6,000 ( 0.00%)  	return *(this->_M_impl._M_start + __n);
+         .                 }
+         .           
+         .               protected:
+         .                 /// Safety check used only from at().
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 _M_range_check(size_type __n) const
+         .                 {
+-- line 1291 ----------------------------------------
+-- line 1874 ----------------------------------------
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	_Guard_alloc(pointer __s, size_type __l, _Base& __vect)
+         .           	: _M_storage(__s), _M_len(__l), _M_vect(__vect)
+         .           	{ }
+         .           
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	~_Guard_alloc()
+         .           	{
+    12,010 ( 0.00%)  	  if (_M_storage)
+         .           	    _M_vect._M_deallocate(_M_storage, _M_len);
+         .           	}
+         .           
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	pointer
+         .           	_M_release()
+         .           	{
+         .           	  pointer __res = _M_storage;
+-- line 1890 ----------------------------------------
+-- line 1979 ----------------------------------------
+         .           	_GLIBCXX20_CONSTEXPR
+         .           	void
+         .           	_M_range_initialize_n(_Iterator __first, _Sentinel __last,
+         .           			      size_type __n)
+         .           	{
+         .           	  pointer __start =
+         .           	    this->_M_allocate(_S_check_init_len(__n, _M_get_Tp_allocator()));
+         .           	  this->_M_impl._M_start = this->_M_impl._M_finish = __start;
+     4,000 ( 0.00%)  	  this->_M_impl._M_end_of_storage = __start + __n;
+         .           	  this->_M_impl._M_finish
+     4,000 ( 0.00%)  	      = std::__uninitialized_copy_a(_GLIBCXX_MOVE(__first), __last,
+         .           					    __start, _M_get_Tp_allocator());
+         .           	}
+         .           
+         .                 // Called by the first initialize_dispatch above and by the
+         .                 // vector(n,value,a) constructor.
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 _M_fill_initialize(size_type __n, const value_type& __value)
+-- line 1997 ----------------------------------------
+-- line 2196 ----------------------------------------
+         .                 { return _M_insert_rval(__position, std::move(__v)); }
+         .           #endif
+         .           
+         .                 // Called by _M_fill_insert, _M_insert_aux etc.
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 size_type
+         .                 _M_check_len(size_type __n, const char* __s) const
+         .                 {
+    18,013 ( 0.00%)  	if (max_size() - size() < __n)
+         .           	  __throw_length_error(__N(__s));
+         .           
+     6,009 ( 0.00%)  	const size_type __len = size() + (std::max)(size(), __n);
+    18,015 ( 0.00%)  	return (__len < size() || __len > max_size()) ? max_size() : __len;
+         .                 }
+         .           
+         .                 // Called by constructors to check initial size.
+         .                 static _GLIBCXX20_CONSTEXPR size_type
+         .                 _S_check_init_len(size_type __n, const allocator_type& __a)
+         .                 {
+        18 ( 0.00%)  	if (__n > _S_max_size(_Tp_alloc_type(__a)))
+         .           	  __throw_length_error(
+         .           	      __N("cannot create std::vector larger than max_size()"));
+         .           	return __n;
+         .                 }
+         .           
+         .                 static _GLIBCXX20_CONSTEXPR size_type
+         .                 _S_max_size(const _Tp_alloc_type& __a) _GLIBCXX_NOEXCEPT
+         .                 {
+-- line 2223 ----------------------------------------
+-- line 2233 ----------------------------------------
+         .                 // Internal erase functions follow.
+         .           
+         .                 // Called by erase(q1,q2), clear(), resize(), _M_fill_assign,
+         .                 // _M_assign_aux.
+         .                 _GLIBCXX20_CONSTEXPR
+         .                 void
+         .                 _M_erase_at_end(pointer __pos) _GLIBCXX_NOEXCEPT
+         .                 {
+    12,000 ( 0.00%)  	if (size_type __n = this->_M_impl._M_finish - __pos)
+         .           	  {
+         .           	    std::_Destroy(__pos, this->_M_impl._M_finish,
+         .           			  _M_get_Tp_allocator());
+         .           	    this->_M_impl._M_finish = __pos;
+         .           	    _GLIBCXX_ASAN_ANNOTATE_SHRINK(__n);
+         .           	  }
+         .                 }
+         .           
+-- line 2249 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/c++/15/bits/stl_algobase.h
+--------------------------------------------------------------------------------
+Ir                 
+
+-- line 255 ----------------------------------------
+        .             template<typename _Tp>
+        .               _GLIBCXX_NODISCARD _GLIBCXX14_CONSTEXPR
+        .               inline const _Tp&
+        .               max(const _Tp& __a, const _Tp& __b)
+        .               {
+        .                 // concept requirements
+        .                 __glibcxx_function_requires(_LessThanComparableConcept<_Tp>)
+        .                 //return  __a < __b ? __b : __a;
+   28,028 ( 0.00%)        if (__a < __b)
+        .           	return __b;
+        .                 return __a;
+        .               }
+        .           
+        .             /**
+        .              *  @brief This does what you think it does.
+        .              *  @ingroup sorting_algorithms
+        .              *  @param  __a  A thing of arbitrary type.
+-- line 271 ----------------------------------------
+-- line 453 ----------------------------------------
+        .           	    {
+        .           	      std::__assign_one<_IsMove>(__result, __first);
+        .           	      ++__result;
+        .           	    }
+        .           	  return __result;
+        .           	}
+        .           #endif
+        .           
+6,024,006 ( 0.46%)        for (; __first != __last; ++__result, (void)++__first)
+        .           	std::__assign_one<_IsMove>(__result, __first);
+        .                 return __result;
+        .               }
+        .           #pragma GCC diagnostic pop
+        .           
+        .             template<bool _IsMove,
+        .           	   typename _Tp, typename _Ref, typename _Ptr, typename _OI>
+        .               _OI
+-- line 469 ----------------------------------------
+-- line 889 ----------------------------------------
+        .           #define _GLIBCXX_MOVE_BACKWARD3(_Tp, _Up, _Vp) std::copy_backward(_Tp, _Up, _Vp)
+        .           #endif
+        .           
+        .           #pragma GCC diagnostic push
+        .           #pragma GCC diagnostic ignored "-Wc++17-extensions"
+        .             template<typename _ForwardIterator, typename _Tp>
+        .               _GLIBCXX20_CONSTEXPR
+        .               inline void
+    6,000 ( 0.00%)      __fill_a1(_ForwardIterator __first, _ForwardIterator __last,
+        .           	      const _Tp& __value)
+        .               {
+        .           #pragma GCC diagnostic push
+        .           #pragma GCC diagnostic ignored "-Wlong-long"
+        .                 // We can optimize this loop by moving the load from __value outside
+        .                 // the loop, but only if we know that making that copy is trivial,
+        .                 // and the assignment in the loop is also trivial (so that the identity
+        .                 // of the operand doesn't matter).
+-- line 905 ----------------------------------------
+-- line 915 ----------------------------------------
+        .           	    && sizeof(_Tp) <= sizeof(long long);
+        .           #pragma GCC diagnostic pop
+        .           
+        .                 // When the condition is true, we use a copy of __value,
+        .                 // otherwise we just use another reference.
+        .                 typedef typename __gnu_cxx::__conditional_type<__load_outside_loop,
+        .           						     const _Tp,
+        .           						     const _Tp&>::__type _Up;
+    6,000 ( 0.00%)        _Up __val(__value);
+9,006,000 ( 0.68%)        for (; __first != __last; ++__first)
+6,000,000 ( 0.45%)  	*__first = __val;
+        .               }
+        .           #pragma GCC diagnostic pop
+        .           
+        .             // Specialization: for char types we can use memset.
+        .             template<typename _Up, typename _Tp>
+        .               _GLIBCXX20_CONSTEXPR
+        .               inline typename
+        .               __gnu_cxx::__enable_if<__is_byte<_Up>::__value
+-- line 933 ----------------------------------------
+-- line 1135 ----------------------------------------
+        .               _GLIBCXX20_CONSTEXPR
+        .               inline _OutputIterator
+        .               __fill_n_a(_OutputIterator __first, _Size __n, const _Tp& __value,
+        .           	       std::random_access_iterator_tag)
+        .               {
+        .           #if __cplusplus >= 201103L
+        .                 static_assert(is_integral<_Size>{}, "fill_n must pass integral size");
+        .           #endif
+   12,000 ( 0.00%)        if (__n <= 0)
+    6,000 ( 0.00%)  	return __first;
+        .           
+        .                 __glibcxx_requires_can_increment(__first, __n);
+        .           
+    6,000 ( 0.00%)        std::__fill_a(__first, __first + __n, __value);
+        .                 return __first + __n;
+        .               }
+        .           
+        .             /**
+        .              *  @brief Fills the range [first,first+n) with copies of value.
+        .              *  @ingroup mutating_algorithms
+        .              *  @param  __first  An output iterator.
+        .              *  @param  __n      The count of copies to perform.
+-- line 1156 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/c++/15/bits/vector.tcc
+--------------------------------------------------------------------------------
+Ir                 
+
+-- line 106 ----------------------------------------
+        .                 _GLIBCXX20_CONSTEXPR
+        .                 typename vector<_Tp, _Alloc>::reference
+        .           #else
+        .                 void
+        .           #endif
+        .                 vector<_Tp, _Alloc>::
+        .                 emplace_back(_Args&&... __args)
+        .                 {
+   24,006 ( 0.00%)  	if (this->_M_impl._M_finish != this->_M_impl._M_end_of_storage)
+        .           	  {
+        .           	    _GLIBCXX_ASAN_ANNOTATE_GROW(1);
+        .           	    _Alloc_traits::construct(this->_M_impl, this->_M_impl._M_finish,
+        .           				     std::forward<_Args>(__args)...);
+    2,000 ( 0.00%)  	    ++this->_M_impl._M_finish;
+        .           	    _GLIBCXX_ASAN_ANNOTATE_GREW(1);
+        .           	  }
+        .           	else
+   12,000 ( 0.00%)  	  _M_realloc_append(std::forward<_Args>(__args)...);
+  770,512 ( 0.06%)  => /usr/include/c++/15/bits/vector.tcc:void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (4,000x)
+        .           #if __cplusplus > 201402L
+        .           	return back();
+        .           #endif
+        .                 }
+        .           #endif
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+-- line 131 ----------------------------------------
+-- line 176 ----------------------------------------
+        .               }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               typename vector<_Tp, _Alloc>::iterator
+        .               vector<_Tp, _Alloc>::
+        .               _M_erase(iterator __position)
+        .               {
+   24,000 ( 0.00%)        if (__position + 1 != end())
+        .           	_GLIBCXX_MOVE3(__position + 1, end(), __position);
+4,034,000 ( 0.31%)        --this->_M_impl._M_finish;
+        .                 _Alloc_traits::destroy(this->_M_impl, this->_M_impl._M_finish);
+        .                 _GLIBCXX_ASAN_ANNOTATE_SHRINK(1);
+        .                 return __position;
+        .               }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               typename vector<_Tp, _Alloc>::iterator
+-- line 194 ----------------------------------------
+-- line 262 ----------------------------------------
+        .           	  this->_M_impl._M_finish = this->_M_impl._M_start + __xlen;
+        .           	}
+        .                 return *this;
+        .               }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               void
+    6,012 ( 0.00%)      vector<_Tp, _Alloc>::
+        .               _M_fill_assign(size_t __n, const value_type& __val)
+        .               {
+        .                 const size_type __sz = size();
+   12,012 ( 0.00%)        if (__n > capacity())
+        .           	{
+        .           	  if (__n <= __sz)
+        .           	    __builtin_unreachable();
+        .           	  vector __tmp(__n, __val, _M_get_Tp_allocator());
+        .           	  __tmp._M_impl._M_swap_data(this->_M_impl);
+        .           	}
+   12,000 ( 0.00%)        else if (__n > __sz)
+        .           	{
+        .           	  std::fill(begin(), end(), __val);
+        .           	  const size_type __add = __n - __sz;
+        .           	  _GLIBCXX_ASAN_ANNOTATE_GROW(__add);
+        .           	  this->_M_impl._M_finish =
+        .           	    std::__uninitialized_fill_n_a(this->_M_impl._M_finish,
+        .           					  __add, __val, _M_get_Tp_allocator());
+        .           	  _GLIBCXX_ASAN_ANNOTATE_GREW(__add);
+        .           	}
+        .                 else
+        .                   _M_erase_at_end(std::fill_n(this->_M_impl._M_start, __n, __val));
+    6,012 ( 0.00%)      }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               template<typename _InputIterator>
+        .                 _GLIBCXX20_CONSTEXPR
+        .                 void
+        .                 vector<_Tp, _Alloc>::
+        .                 _M_assign_aux(_InputIterator __first, _InputIterator __last,
+        .           		    std::input_iterator_tag)
+-- line 301 ----------------------------------------
+-- line 549 ----------------------------------------
+        .                 this->_M_impl._M_end_of_storage = __new_start + __len;
+        .               }
+        .           
+        .           #if __cplusplus >= 201103L
+        .             template<typename _Tp, typename _Alloc>
+        .               template<typename... _Args>
+        .                 _GLIBCXX20_CONSTEXPR
+        .                 void
+   36,000 ( 0.00%)        vector<_Tp, _Alloc>::
+        .                 _M_realloc_append(_Args&&... __args)
+        .           #else
+        .             template<typename _Tp, typename _Alloc>
+        .               void
+        .               vector<_Tp, _Alloc>::
+        .               _M_realloc_append(const _Tp& __x)
+        .           #endif
+        .               {
+-- line 565 ----------------------------------------
+-- line 578 ----------------------------------------
+        .           	// The order of the three operations is dictated by the C++11
+        .           	// case, where the moves could alter a new element belonging
+        .           	// to the existing vector.  This is an issue only for callers
+        .           	// taking the element by lvalue ref (see last bullet of C++11
+        .           	// [res.on.arguments]).
+        .           
+        .           	// If this throws, the existing elements are unchanged.
+        .           #if __cplusplus >= 201103L
+    2,006 ( 0.00%)  	_Alloc_traits::construct(this->_M_impl,
+        .           				 std::__to_address(__new_start + __elems),
+        .           				 std::forward<_Args>(__args)...);
+        .           #else
+        .           	_Alloc_traits::construct(this->_M_impl,
+        .           				 __new_start + __elems,
+        .           				 __x);
+        .           #endif
+        .           
+        .           #if __cplusplus >= 201103L
+        .           	if _GLIBCXX17_CONSTEXPR (_S_use_relocate())
+        .           	  {
+        .           	    // Relocation cannot throw.
+        .           	    __new_finish = _S_relocate(__old_start, __old_finish,
+        .           				       __new_start, _M_get_Tp_allocator());
+   24,003 ( 0.00%)  	    ++__new_finish;
+        .           	  }
+        .           	else
+        .           #endif
+        .           	  {
+        .           	    // RAII type to destroy initialized elements.
+        .           	    struct _Guard_elts
+        .           	    {
+        .           	      pointer _M_first, _M_last;  // Elements to destroy
+-- line 609 ----------------------------------------
+-- line 631 ----------------------------------------
+        .           
+        .           	    ++__new_finish;
+        .           
+        .           	    // New storage has been fully initialized, destroy the old elements.
+        .           	    __guard_elts._M_first = __old_start;
+        .           	    __guard_elts._M_last = __old_finish;
+        .           	  }
+        .           	__guard._M_storage = __old_start;
+   12,004 ( 0.00%)  	__guard._M_len = this->_M_impl._M_end_of_storage - __old_start;
+        .                 }
+        .                 // deallocate should be called before assignments to _M_impl,
+        .                 // to avoid call-clobbering
+        .           
+    4,000 ( 0.00%)        this->_M_impl._M_start = __new_start;
+    4,000 ( 0.00%)        this->_M_impl._M_finish = __new_finish;
+   12,009 ( 0.00%)        this->_M_impl._M_end_of_storage = __new_start + __len;
+   32,000 ( 0.00%)      }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               void
+        .               vector<_Tp, _Alloc>::
+        .               _M_fill_insert(iterator __position, size_type __n, const value_type& __x)
+        .               {
+        .                 if (__n != 0)
+-- line 655 ----------------------------------------
+-- line 805 ----------------------------------------
+        .           	   this->_M_impl._M_end_of_storage = __new_start + __len;
+        .           	 }
+        .               }
+        .           
+        .           #if __cplusplus >= 201103L
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               void
+       12 ( 0.00%)      vector<_Tp, _Alloc>::
+        .               _M_default_append(size_type __n)
+        .               {
+        4 ( 0.00%)        if (__n != 0)
+        .           	{
+        .           	  const size_type __size = size();
+        2 ( 0.00%)  	  size_type __navail = size_type(this->_M_impl._M_end_of_storage
+       10 ( 0.00%)  					 - this->_M_impl._M_finish);
+        .           
+        4 ( 0.00%)  	  if (__size > max_size() || __navail > max_size() - __size)
+        .           	    __builtin_unreachable();
+        .           
+        4 ( 0.00%)  	  if (__navail >= __n)
+        .           	    {
+        .           	      if (!this->_M_impl._M_finish)
+        .           		__builtin_unreachable();
+        .           
+        .           	      _GLIBCXX_ASAN_ANNOTATE_GROW(__n);
+        .           	      this->_M_impl._M_finish =
+        .           		std::__uninitialized_default_n_a(this->_M_impl._M_finish,
+        .           						 __n, _M_get_Tp_allocator());
+-- line 833 ----------------------------------------
+-- line 842 ----------------------------------------
+        .           
+        .           	      const size_type __len =
+        .           		_M_check_len(__n, "vector::_M_default_append");
+        .           	      pointer __new_start(this->_M_allocate(__len));
+        .           
+        .           	      {
+        .           		_Guard_alloc __guard(__new_start, __len, *this);
+        .           
+        4 ( 0.00%)  		std::__uninitialized_default_n_a(__new_start + __size, __n,
+        .           						 _M_get_Tp_allocator());
+        .           
+        .           		if _GLIBCXX17_CONSTEXPR (_S_use_relocate())
+        .           		  {
+        .           		    _S_relocate(__old_start, __old_finish,
+        .           				__new_start, _M_get_Tp_allocator());
+        .           		  }
+        .           		else
+-- line 858 ----------------------------------------
+-- line 887 ----------------------------------------
+        .           		  }
+        .           		_GLIBCXX_ASAN_ANNOTATE_REINIT;
+        .           		__guard._M_storage = __old_start;
+        .           		__guard._M_len = this->_M_impl._M_end_of_storage - __old_start;
+        .           	      }
+        .           	      // deallocate should be called before assignments to _M_impl,
+        .           	      // to avoid call-clobbering
+        .           
+        2 ( 0.00%)  	      this->_M_impl._M_start = __new_start;
+        8 ( 0.00%)  	      this->_M_impl._M_finish = __new_start + __size + __n;
+        4 ( 0.00%)  	      this->_M_impl._M_end_of_storage = __new_start + __len;
+        .           	    }
+        .           	}
+       10 ( 0.00%)      }
+        .           
+        .             template<typename _Tp, typename _Alloc>
+        .               _GLIBCXX20_CONSTEXPR
+        .               bool
+        .               vector<_Tp, _Alloc>::
+        .               _M_shrink_to_fit()
+        .               {
+        .                 if (capacity() == size())
+-- line 908 ----------------------------------------
+
+--------------------------------------------------------------------------------
+The following files chosen for auto-annotation could not be found:
+--------------------------------------------------------------------------------
+  ./csu/../csu/libc-start.c
+  ./csu/../sysdeps/nptl/libc_start_call_main.h
+  ./malloc/./malloc/malloc.c
+  ./nptl/./nptl/pthread_create.c
+  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+
+--------------------------------------------------------------------------------
+Ir                   
+--------------------------------------------------------------------------------
+457,034,995 (34.64%)  events annotated
+

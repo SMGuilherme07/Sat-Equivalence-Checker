@@ -1,0 +1,27 @@
+==11648== Cachegrind, a high-precision tracing profiler
+==11648== Copyright (C) 2002-2024, and GNU GPL'd, by Nicholas Nethercote et al.
+==11648== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==11648== Command: ./solver_omp enorme/f1.cnf enorme/f2_equivalente.cnf
+==11648== Parent PID: 11639
+==11648== 
+--11648-- warning: L3 cache found, using its data for the LL simulation.
+==11648== 
+==11648== I refs:        1,304,535,502
+==11648== I1  misses:            3,447
+==11648== LLi misses:            2,954
+==11648== I1  miss rate:          0.00%
+==11648== LLi miss rate:          0.00%
+==11648== 
+==11648== D refs:          429,277,962  (278,564,760 rd   + 150,713,202 wr)
+==11648== D1  misses:       14,148,580  ( 10,877,146 rd   +   3,271,434 wr)
+==11648== LLd misses:           28,365  (     16,457 rd   +      11,908 wr)
+==11648== D1  miss rate:           3.3% (        3.9%     +         2.2%  )
+==11648== LLd miss rate:           0.0% (        0.0%     +         0.0%  )
+==11648== 
+==11648== LL refs:          14,152,027  ( 10,880,593 rd   +   3,271,434 wr)
+==11648== LL misses:            31,319  (     19,411 rd   +      11,908 wr)
+==11648== LL miss rate:            0.0% (        0.0%     +         0.0%  )
+==11648== 
+==11648== Branches:        219,052,731  (206,916,473 cond +  12,136,258 ind)
+==11648== Mispredicts:         651,723  (    642,134 cond +       9,589 ind)
+==11648== Mispred rate:            0.3% (        0.3%     +         0.1%   )

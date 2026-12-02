@@ -1,0 +1,8 @@
+heaptrack output will be written to "/mnt/c/Users/guims/Desktop/Computacao Paralela/resultados_heaptrack/enorme_omp/heaptrack_enorme_omp.gz"
+starting application, this might take some time...
+Iguais (Equivalentes)
+Heaptrack finished! Now run the following to investigate the data:
+
+  heaptrack --analyze "/mnt/c/Users/guims/Desktop/Computacao Paralela/resultados_heaptrack/enorme_omp/heaptrack_enorme_omp.gz"
+
+heaptrack_gui detected, automatically opening the file...
