@@ -3,6 +3,7 @@
 #include <string>
 #include <vector>
 #include <cstdlib>
+#include <utility>
 
 using namespace std;
 
@@ -23,19 +24,7 @@ public:
   vector<int> literal_polarity;
   vector<vector<int>> clauses;
 
-  Formula()
-  {
-    num_vars = 0;
-  }
-
-  Formula(const Formula &f)
-  {
-    num_vars = f.num_vars;
-    literals = f.literals;
-    clauses = f.clauses;
-    literal_frequency = f.literal_frequency;
-    literal_polarity = f.literal_polarity;
-  }
+  Formula() { num_vars = 0; }  
 
   void recalculate_stats()
   {
@@ -266,7 +255,11 @@ int SATSolverDPLL::DPLL(Formula f)
 
   for (int j = 0; j < 2; j++)
   {
-    Formula new_f = f;
+    Formula new_f;
+    if (j == 0)
+      new_f = f;         
+    else
+      new_f = std::move(f);   
 
     if (new_f.literal_polarity[variavel_escolhida] > 0)
     {
@@ -280,12 +273,13 @@ int SATSolverDPLL::DPLL(Formula f)
     new_f.literal_frequency[variavel_escolhida] = -1;
 
     int transform_result = apply_transform(new_f, variavel_escolhida);
+    
     if (transform_result == Cat::satisfied)
       return Cat::satisfied;
     if (transform_result == Cat::unsatisfied)
       continue;
 
-    if (DPLL(new_f) == Cat::satisfied)
+    if (DPLL(std::move(new_f)) == Cat::satisfied)
       return Cat::satisfied;
   }
 
