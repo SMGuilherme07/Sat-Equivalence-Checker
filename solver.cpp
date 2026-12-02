@@ -171,7 +171,7 @@ private:
   int apply_transform(Formula &f, int literal_to_apply);
 
 public:
-  bool is_sat(Formula f);
+  bool is_sat(Formula &f);
 };
 
 int SATSolverDPLL::unit_propagate(Formula &f)
@@ -292,7 +292,7 @@ int SATSolverDPLL::DPLL(Formula f)
   return Cat::unsatisfied;
 }
 
-bool SATSolverDPLL::is_sat(Formula f)
+bool SATSolverDPLL::is_sat(Formula &f)
 {
   return DPLL(f) == Cat::satisfied;
 }
