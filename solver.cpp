@@ -319,25 +319,45 @@ bool check_difference(const Formula &F_base, const vector<int> &C_alvo, SATSolve
 bool check_equivalence(const Formula &f1, const Formula &f2, SATSolverDPLL &solver)
 {
 
+  bool found = false;
+
+  int n2 = f2.clauses.size();
+  
+  #pragma omp parallel for schedule(dynamic)
   // Testa F1 contra F2
-  for (int i = 0; i < f2.clauses.size(); i++)
+  for (int i = 0; i < n2; i++)
   {
-    if (check_difference(f1, f2.clauses[i], solver) == true)
+    bool ja_achou;
+    #pragma omp atomic read
+    ja_achou = found;
+    if (ja_achou) continue;
+
+    if (check_difference(f1, f2.clauses[i], solver))
     {
-      return false;
+      #pragma omp atomic write
+      found = true;
     }
   }
+  if (found) return false;
 
+  int n1 = f1.clauses.size();
+  #pragma omp parallel for schedule(dynamic)
   // Testa F2 contra F1
-  for (int i = 0; i < f1.clauses.size(); i++)
+  for (int i = 0; i < n1; i++)
   {
-    if (check_difference(f2, f1.clauses[i], solver) == true)
+    bool ja_achou;
+    #pragma omp atomic read
+    ja_achou = found;
+    if (ja_achou) continue;
+
+    if (check_difference(f2, f1.clauses[i], solver))
     {
-      return false;
+      #pragma omp atomic write
+      found = true;
     }
   }
 
-  return true;
+  return !found;
 }
 
 int main(int argc, char *argv[])
