@@ -1,0 +1,7 @@
+==2251== Massif, a heap profiler
+==2251== Copyright (C) 2003-2024, and GNU GPL'd, by Nicholas Nethercote et al.
+==2251== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==2251== Command: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
+==2251== Parent PID: 2242
+==2251== 
+==2251== 

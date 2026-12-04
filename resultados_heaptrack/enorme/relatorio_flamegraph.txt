@@ -3,7 +3,7 @@ Debuggee command was: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
 finished reading file, now analyzing data:
 
 MOST CALLS TO ALLOCATION FUNCTIONS
-6042012 calls to allocation functions with 140.03K peak consumption from
+2014006 calls to allocation functions with 60.00K peak consumption from
 std::__new_allocator<>::allocate(unsigned long, void const*)
   at /usr/include/c++/15/bits/new_allocator.h:151
   in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
@@ -13,70 +13,70 @@ std::_Vector_base<>::_M_allocate(unsigned long)
   at /usr/include/c++/15/bits/stl_vector.h:387
 void std::vector<>::_M_realloc_append<>(int&&)
   at /usr/include/c++/15/bits/vector.tcc:572
-1002000 calls with 8.01K peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
+1000000 calls with 0B peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:334
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-1002000 calls with 0B peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    SATSolverDPLL::is_sat(Formula)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:297
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:348
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-1002000 calls with 8.01K peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    SATSolverDPLL::is_sat(Formula)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:297
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-1002000 calls with 0B peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:348
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1000000 calls with 8.00K peak consumption from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
     Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-  and 1034012 from 43 other places
+2000 calls with 0B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:334
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+2000 calls with 8.00K peak consumption from:
+    int& std::vector<>::emplace_back<>(int&&)
+      at /usr/include/c++/15/bits/vector.tcc:123
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    std::vector<>::push_back(int&&)
+      at /usr/include/c++/15/bits/stl_vector.h:1434
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:133
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+2000 calls with 4B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+  and 8006 from 13 other places
 
-8004 calls to allocation functions with 192.10K peak consumption from
+4002 calls to allocation functions with 120.00K peak consumption from
 std::__new_allocator<>::allocate(unsigned long, void const*)
   at /usr/include/c++/15/bits/new_allocator.h:151
   in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
@@ -86,63 +86,44 @@ std::_Vector_base<>::_M_allocate(unsigned long)
   at /usr/include/c++/15/bits/stl_vector.h:387
 std::vector<>::_M_default_append(unsigned long)
   at /usr/include/c++/15/bits/vector.tcc:845
-1000 calls with 0B peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
+1000 calls with 24.00K peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1000 calls with 48.00K peak consumption from:
-    std::vector<>::push_back(std::vector<> const&)
-      at /usr/include/c++/15/bits/stl_vector.h:1427
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:318
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-1000 calls with 24.05K peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-1000 calls with 24.05K peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    SATSolverDPLL::is_sat(Formula)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:297
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1000 calls with 0B peak consumption from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:334
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:348
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-  and 3004 from 7 other places
+1000 calls with 0B peak consumption from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:334
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+1 calls with 24.00K peak consumption from:
+    std::vector<>::resize(unsigned long)
+      at /usr/include/c++/15/bits/stl_vector.h:1146
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:106
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+  and 1 from 1 other places
 
 3 calls to allocation functions with 128B peak consumption from
 std::__new_allocator<>::allocate(unsigned long, void const*)
@@ -159,7 +140,7 @@ std::__cxx11::basic_string<>& std::vector<>::emplace_back<>(std::__cxx11::basic_
 std::vector<>::push_back(std::__cxx11::basic_string<>&&)
   at /usr/include/c++/15/bits/stl_vector.h:1434
 main
-  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:366
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:352
 3 calls with 128B peak consumption from:
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
@@ -179,7 +160,7 @@ void std::__cxx11::basic_string<>::_M_construct<>(char const*, unsigned long)
       at /usr/include/c++/15/bits/basic_string.h:617
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:370
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:356
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
       in /usr/lib/x86_64-linux-gnu/libc.so.6
@@ -193,7 +174,7 @@ void std::__cxx11::basic_string<>::_M_construct<>(char const*, unsigned long)
       at /usr/include/c++/15/bits/basic_string.h:617
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
       in /usr/lib/x86_64-linux-gnu/libc.so.6
@@ -218,14 +199,14 @@ std::vector<>::_M_initialize(unsigned long)
 std::vector<>::vector(unsigned long, bool const&, std::allocator<> const&)
   at /usr/include/c++/15/bits/stl_bvector.h:814
 readCNF(std::__cxx11::basic_string<>)
-  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:118
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:107
 1 calls with 0B peak consumption from:
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1 calls with 0B peak consumption from:
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 
 2 calls to allocation functions with 0B peak consumption from
@@ -242,9 +223,9 @@ std::basic_filebuf<>::_M_allocate_internal_buffer()
     std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
       at /usr/include/c++/15/fstream:610
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:75
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1 calls with 0B peak consumption from:
     std::basic_filebuf<>::open(char const*, std::_Ios_Openmode)
@@ -257,9 +238,9 @@ std::basic_filebuf<>::_M_allocate_internal_buffer()
     std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
       at /usr/include/c++/15/fstream:610
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:75
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 
 2 calls to allocation functions with 0B peak consumption from
@@ -274,9 +255,9 @@ std::__cxx11::basic_string<>::_M_mutate(unsigned long, unsigned long, char const
       at /usr/include/c++/15/bits/basic_string.h:4407
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:91
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:80
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1 calls with 0B peak consumption from:
     std::__cxx11::basic_string<>::_M_append(char const*, unsigned long)
@@ -287,9 +268,9 @@ std::__cxx11::basic_string<>::_M_mutate(unsigned long, unsigned long, char const
       at /usr/include/c++/15/bits/basic_string.h:4407
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:91
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:80
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 
 2 calls to allocation functions with 0B peak consumption from
@@ -311,9 +292,9 @@ _IO_new_fopen
     std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
       at /usr/include/c++/15/fstream:610
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:75
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 1 calls with 0B peak consumption from:
     std::__basic_file<>::open(char const*, std::_Ios_Openmode, int)
@@ -328,9 +309,9 @@ _IO_new_fopen
     std::basic_ifstream<>::basic_ifstream(std::__cxx11::basic_string<> const&, std::_Ios_Openmode)
       at /usr/include/c++/15/fstream:610
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:75
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:64
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 
 1 calls to allocation functions with 26B peak consumption from
@@ -340,7 +321,7 @@ void std::__cxx11::basic_string<>::_M_construct<>(char const*, char const*, std:
 std::__cxx11::basic_string<>::basic_string<>(char const*, std::allocator<> const&)
   at /usr/include/c++/15/bits/basic_string.h:714
 main
-  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:366
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:352
 1 calls with 26B peak consumption from:
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
@@ -352,7 +333,7 @@ main
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 
 1 calls to allocation functions with 73.73K peak consumption from
-0x7bc2f3cbf8f6
+0x7b90c2abf8f6
   in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
 1 calls with 73.73K peak consumption from:
     call_init
@@ -368,7 +349,7 @@ main
 
 
 PEAK MEMORY CONSUMERS
-192.10K peak memory consumed over 8004 calls from
+120.00K peak memory consumed over 4002 calls from
 std::__new_allocator<>::allocate(unsigned long, void const*)
   at /usr/include/c++/15/bits/new_allocator.h:151
   in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
@@ -379,134 +360,41 @@ std::_Vector_base<>::_M_allocate(unsigned long)
 std::vector<>::_M_default_append(unsigned long)
   at /usr/include/c++/15/bits/vector.tcc:845
 48.00K consumed over 1000 calls from:
-    std::vector<>::push_back(std::vector<> const&)
-      at /usr/include/c++/15/bits/stl_vector.h:1427
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:318
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-24.05K consumed over 1000 calls from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
+24.00K consumed over 1000 calls from:
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-24.05K consumed over 1000 calls from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    SATSolverDPLL::is_sat(Formula)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:297
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 24.00K consumed over 1 calls from:
     std::vector<>::resize(unsigned long)
       at /usr/include/c++/15/bits/stl_vector.h:1146
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:117
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:106
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
 24.00K consumed over 1 calls from:
     std::vector<>::resize(unsigned long)
       at /usr/include/c++/15/bits/stl_vector.h:1146
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:117
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:106
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-  and 48.00K from 7 other places
-
-140.03K peak memory consumed over 6042012 calls from
-std::__new_allocator<>::allocate(unsigned long, void const*)
-  at /usr/include/c++/15/bits/new_allocator.h:151
-  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
-  at /usr/include/c++/15/bits/alloc_traits.h:614
-std::_Vector_base<>::_M_allocate(unsigned long)
-  at /usr/include/c++/15/bits/stl_vector.h:387
-void std::vector<>::_M_realloc_append<>(int&&)
-  at /usr/include/c++/15/bits/vector.tcc:572
-8.01K consumed over 1002000 calls from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    SATSolverDPLL::is_sat(Formula)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:297
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-8.01K consumed over 1002000 calls from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_difference(Formula, std::vector<>, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:322
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-8.00K consumed over 1000000 calls from:
-    Formula::Formula(Formula const&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:35
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    check_equivalence(Formula, Formula, SATSolverDPLL&)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:339
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:377
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-8.00K consumed over 2000 calls from:
-    int& std::vector<>::emplace_back<>(int&&)
-      at /usr/include/c++/15/bits/vector.tcc:123
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    std::vector<>::push_back(int&&)
-      at /usr/include/c++/15/bits/stl_vector.h:1434
-    readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:144
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:373
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-8.00K consumed over 2000 calls from:
-    int& std::vector<>::emplace_back<>(int&&)
-      at /usr/include/c++/15/bits/vector.tcc:123
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-    std::vector<>::push_back(int&&)
-      at /usr/include/c++/15/bits/stl_vector.h:1434
-    readCNF(std::__cxx11::basic_string<>)
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:144
-    main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:372
-      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
-  and 100.02K from 43 other places
+  and 0B from 1 other places
 
 73.73K peak memory consumed over 1 calls from
-0x7bc2f3cbf8f6
+0x7b90c2abf8f6
   in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
 73.73K consumed over 1 calls from:
     call_init
@@ -519,6 +407,80 @@ void std::vector<>::_M_realloc_append<>(int&&)
       at ./elf/./elf/dl-init.c:121
     _dl_start_user
       in /lib64/ld-linux-x86-64.so.2
+
+60.00K peak memory consumed over 2014006 calls from
+std::__new_allocator<>::allocate(unsigned long, void const*)
+  at /usr/include/c++/15/bits/new_allocator.h:151
+  in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+std::allocator_traits<>::allocate(std::allocator<>&, unsigned long)
+  at /usr/include/c++/15/bits/alloc_traits.h:614
+std::_Vector_base<>::_M_allocate(unsigned long)
+  at /usr/include/c++/15/bits/stl_vector.h:387
+void std::vector<>::_M_realloc_append<>(int&&)
+  at /usr/include/c++/15/bits/vector.tcc:572
+8.00K consumed over 1000000 calls from:
+    std::vector<>* std::uninitialized_copy<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:266
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    std::vector<>* std::__uninitialized_copy_a<>(__gnu_cxx::__normal_iterator<>, __gnu_cxx::__normal_iterator<>, std::vector<>*, std::allocator<>&)
+      at /usr/include/c++/15/bits/stl_uninitialized.h:637
+    std::vector<>::vector(std::vector<> const&)
+      at /usr/include/c++/15/bits/stl_vector.h:636
+    Formula::Formula(Formula const&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:18
+    check_difference(Formula const&, std::vector<> const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:296
+    check_equivalence(Formula const&, Formula const&, SATSolverDPLL&)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:325
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:367
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+8.00K consumed over 2000 calls from:
+    int& std::vector<>::emplace_back<>(int&&)
+      at /usr/include/c++/15/bits/vector.tcc:123
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    std::vector<>::push_back(int&&)
+      at /usr/include/c++/15/bits/stl_vector.h:1434
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:133
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:359
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+8.00K consumed over 2000 calls from:
+    int& std::vector<>::emplace_back<>(int&&)
+      at /usr/include/c++/15/bits/vector.tcc:123
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    std::vector<>::push_back(int&&)
+      at /usr/include/c++/15/bits/stl_vector.h:1434
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:133
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+4.00K consumed over 1 calls from:
+    std::vector<>::assign(unsigned long, int const&)
+      at /usr/include/c++/15/bits/stl_vector.h:876
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    Formula::recalculate_stats()
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:31
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:151
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+4.00K consumed over 1 calls from:
+    std::vector<>::assign(unsigned long, int const&)
+      at /usr/include/c++/15/bits/stl_vector.h:876
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+    Formula::recalculate_stats()
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:32
+    readCNF(std::__cxx11::basic_string<>)
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:151
+    main
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:358
+      in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
+  and 28.00K from 13 other places
 
 128B peak memory consumed over 3 calls from
 std::__new_allocator<>::allocate(unsigned long, void const*)
@@ -535,7 +497,7 @@ std::__cxx11::basic_string<>& std::vector<>::emplace_back<>(std::__cxx11::basic_
 std::vector<>::push_back(std::__cxx11::basic_string<>&&)
   at /usr/include/c++/15/bits/stl_vector.h:1434
 main
-  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:366
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:352
 128B consumed over 3 calls from:
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
@@ -555,7 +517,7 @@ void std::__cxx11::basic_string<>::_M_construct<>(char const*, unsigned long)
       at /usr/include/c++/15/bits/basic_string.h:617
       in /mnt/c/Users/guims/Desktop/Computacao Paralela/solver
     main
-      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:370
+      at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:356
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
       in /usr/lib/x86_64-linux-gnu/libc.so.6
@@ -572,7 +534,7 @@ void std::__cxx11::basic_string<>::_M_construct<>(char const*, char const*, std:
 std::__cxx11::basic_string<>::basic_string<>(char const*, std::allocator<> const&)
   at /usr/include/c++/15/bits/basic_string.h:714
 main
-  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:366
+  at /mnt/c/Users/guims/Desktop/Computacao Paralela/solver.cpp:352
 26B consumed over 1 calls from:
     __libc_start_call_main
       at ../sysdeps/nptl/libc_start_call_main.h:59
@@ -586,7 +548,7 @@ main
 
 MOST TEMPORARY ALLOCATIONS
 1 temporary allocations of 1 allocations in total (100.00%) from
-0x7bc2f3cbf8f6
+0x7b90c2abf8f6
   in /usr/lib/x86_64-linux-gnu/libstdc++.so.6
 1 temporary allocations of 1 allocations in total (100.00%) from:
     call_init
@@ -601,9 +563,9 @@ MOST TEMPORARY ALLOCATIONS
       in /lib64/ld-linux-x86-64.so.2
 
 
-total runtime: 1.31s.
-calls to allocation functions: 6050032 (4607792/s)
-temporary memory allocations: 1 (0/s)
-peak heap memory consumption: 406.04K
-peak RSS (including heaptrack overhead): 5.82M
+total runtime: 0.52s.
+calls to allocation functions: 2018024 (3873366/s)
+temporary memory allocations: 1 (1/s)
+peak heap memory consumption: 253.91K
+peak RSS (including heaptrack overhead): 5.59M
 total memory leaked: 4.10K

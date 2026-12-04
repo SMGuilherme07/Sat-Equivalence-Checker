@@ -1,0 +1,1532 @@
+--------------------------------------------------------------------------------
+Command:            ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
+Massif arguments:   --time-unit=ms --massif-out-file=resultados_massif/enorme/massif.out
+ms_print arguments: resultados_massif/enorme/massif.out
+--------------------------------------------------------------------------------
+
+
+    KB
+295.0^        ##                                                              
+     |        #                                                               
+     |        #       :                      ::     @:      :          ::     
+     |        # :@    ::::::                 :::@   @::     ::@:::     ::::@  
+     |        # :@: :::::::     :@::::@::  @::::@:  @:::  ::::@:::: :@:::::@: 
+     |        # :@::::::::: :::::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |        # :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |       :# :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |       :# :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |       :# :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+     |       :# :@::::::::: : :::@::::@::::@::::@:::@::::@::::@::::::@:::::@::
+   0 +----------------------------------------------------------------------->s
+     0                                                                   4.509
+
+Number of snapshots: 73
+ Detailed snapshots: [2 (peak), 4, 19, 24, 29, 34, 39, 44, 49, 59, 69]
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1            475           73,736           73,728             8            0
+  2            517          302,112          253,912        48,200            0
+84.05% (253,912B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->24.40% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->24.40% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->24.40% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->24.40% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->24.40% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->24.40% (73,728B) 0x2: ???
+|           ->24.40% (73,728B) 0x1FFEFFFDB6: ???
+|             ->24.40% (73,728B) 0x1FFEFFFDBF: ???
+|               ->24.40% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->15.89% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->15.89% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->15.89% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->15.89% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->15.89% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->15.89% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->15.89% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->15.89% (48,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|               ->15.89% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|                 
+->15.89% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->15.89% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->15.89% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->15.89% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->15.89% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->15.89% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->07.94% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->07.94% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->07.94% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->07.94% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->07.94% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->07.94% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->07.94% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->07.94% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->07.94% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->07.94% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->07.94% (24,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->07.94% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->07.94% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->07.94% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->07.94% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->07.94% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->07.94% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->07.94% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->07.94% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->02.65% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->02.65% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->02.65% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.32% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.32% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->02.65% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->02.65% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->02.65% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.32% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.32% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->02.65% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->02.65% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->02.65% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.32% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.32% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->05.30% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->05.30% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->05.30% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->05.30% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->05.30% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->05.30% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->05.30% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->02.65% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->02.65% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->02.65% (8,000B) 0x4006187: allocate (new_allocator.h:151)
+| ->02.65% (8,000B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->02.65% (8,000B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->02.65% (8,000B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->02.65% (8,000B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->02.65% (8,000B) 0x4006187: vector (stl_vector.h:633)
+|           ->02.65% (8,000B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->02.65% (8,000B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->02.65% (8,000B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->02.65% (8,000B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->02.65% (8,000B) 0x4005255: vector (stl_vector.h:636)
+|                     ->02.65% (8,000B) 0x4005255: Formula (solver.cpp:18)
+|                       ->02.65% (8,000B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->02.65% (8,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                           ->02.65% (8,000B) 0x4002FF6: main (solver.cpp:367)
+|                             
+->01.32% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.32% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.32% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.32% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.32% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.32% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.32% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.32% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.32% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.32% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.32% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.32% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.32% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.32% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.32% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.32% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.32% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.32% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.32% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.32% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.32% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.32% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.32% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.32% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.32% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.32% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.32% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.32% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.32% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.32% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->00.06% (184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  3            629          265,952          225,872        40,080            0
+  4            693          262,160          224,608        37,552            0
+85.68% (224,608B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->28.12% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->28.12% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->28.12% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->28.12% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->28.12% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->28.12% (73,728B) 0x2: ???
+|           ->28.12% (73,728B) 0x1FFEFFFDB6: ???
+|             ->28.12% (73,728B) 0x1FFEFFFDBF: ???
+|               ->28.12% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->18.31% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->18.31% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->18.31% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->18.31% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->18.31% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->18.31% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->18.31% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->18.31% (48,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|               ->18.31% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|                 
+->18.31% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->18.31% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->18.31% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->18.31% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->18.31% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->18.31% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.15% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.15% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.15% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.15% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.15% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.15% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.15% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.15% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.15% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.05% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.05% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.05% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.53% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.53% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.05% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.05% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.05% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.53% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.53% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.05% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.05% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.05% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.53% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.53% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.10% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.10% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.10% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.10% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.10% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.10% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.10% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.05% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.05% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.53% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.53% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.53% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.53% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.53% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.53% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.53% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.53% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.53% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.53% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.53% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.53% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.53% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.53% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.53% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.53% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.53% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.53% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.53% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.53% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.53% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.53% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.53% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.53% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.53% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.53% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.53% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.53% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.53% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.53% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.03% (2,696B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.03% (2,696B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.03% (2,696B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.03% (2,696B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.03% (2,696B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.03% (2,696B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.03% (2,696B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.03% (2,696B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.03% (2,696B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.03% (2,696B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.03% (2,696B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.03% (2,696B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.03% (2,696B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.03% (2,696B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                           ->01.03% (2,696B) 0x4002FF6: main (solver.cpp:367)
+|                             
+->00.07% (184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  5            757          255,320          222,328        32,992            0
+  6            821          234,184          199,276        34,908            0
+  7            885          242,512          202,052        40,460            0
+  8            949          248,848          204,164        44,684            0
+  9          1,013          276,824          229,496        47,328            0
+ 10          1,077          270,248          227,304        42,944            0
+ 11          1,141          266,048          225,904        40,144            0
+ 12          1,205          260,816          224,160        36,656            0
+ 13          1,269          258,560          223,408        35,152            0
+ 14          1,383          239,944          201,196        38,748            0
+ 15          1,503          234,304          199,316        34,988            0
+ 16          1,563          236,104          199,916        36,188            0
+ 17          1,623          240,928          201,524        39,404            0
+ 18          1,683          247,456          203,700        43,756            0
+ 19          1,743          253,144          205,596        47,548            0
+81.22% (205,596B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->29.12% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->29.12% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->29.12% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->29.12% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->29.12% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->29.12% (73,728B) 0x2: ???
+|           ->29.12% (73,728B) 0x1FFEFFFDB6: ???
+|             ->29.12% (73,728B) 0x1FFEFFFDBF: ???
+|               ->29.12% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->18.96% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->18.96% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->18.96% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->18.96% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->18.96% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->18.96% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.48% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.48% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.48% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->09.48% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->09.48% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->09.48% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->09.48% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->09.48% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->09.48% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->09.48% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->09.48% (24,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->09.48% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->09.48% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.48% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.48% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.48% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.48% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.48% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.48% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.16% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.16% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.16% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.58% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.58% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.16% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.16% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.16% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.58% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.58% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.16% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.16% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.16% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.58% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.58% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.32% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.32% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.32% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.32% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.32% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.32% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.32% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.16% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.16% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->03.04% (7,688B) 0x4006187: allocate (new_allocator.h:151)
+| ->03.04% (7,688B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->03.04% (7,688B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->03.04% (7,688B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->03.04% (7,688B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->03.04% (7,688B) 0x4006187: vector (stl_vector.h:633)
+|           ->03.04% (7,688B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->03.04% (7,688B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->03.04% (7,688B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->03.04% (7,688B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->03.04% (7,688B) 0x4005255: vector (stl_vector.h:636)
+|                     ->03.04% (7,688B) 0x4005255: Formula (solver.cpp:18)
+|                       ->03.04% (7,688B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->03.04% (7,688B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                           ->03.04% (7,688B) 0x4002FF6: main (solver.cpp:367)
+|                             
+->01.58% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.58% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.58% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.58% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.58% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.58% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.58% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.58% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.58% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.58% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.58% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.58% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.58% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.58% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.58% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.58% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.58% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.58% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.58% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.58% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.58% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.58% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.58% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.58% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.58% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.58% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.58% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.58% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.58% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.58% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->00.07% (180B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 20          1,803          247,528          203,724        43,804            0
+ 21          1,863          250,336          204,660        45,676            0
+ 22          1,923          248,728          204,124        44,604            0
+ 23          1,983          246,784          203,476        43,308            0
+ 24          2,043          244,168          202,604        41,564            0
+82.98% (202,604B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->30.20% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->30.20% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->30.20% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->30.20% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->30.20% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->30.20% (73,728B) 0x2: ???
+|           ->30.20% (73,728B) 0x1FFEFFFDB6: ???
+|             ->30.20% (73,728B) 0x1FFEFFFDBF: ???
+|               ->30.20% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->19.66% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->19.66% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->19.66% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->19.66% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->19.66% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->19.66% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.83% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.83% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.83% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->09.83% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->09.83% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->09.83% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->09.83% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->09.83% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->09.83% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->09.83% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->09.83% (24,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->09.83% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->09.83% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.83% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.83% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.83% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.83% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.83% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.83% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.28% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.28% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.28% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.28% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.28% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.28% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.28% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.28% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.28% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.55% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.55% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.55% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.55% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.55% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.55% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.55% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.28% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.28% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.92% (4,696B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.92% (4,696B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.92% (4,696B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.92% (4,696B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.92% (4,696B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.92% (4,696B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.92% (4,696B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.92% (4,696B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.92% (4,696B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.92% (4,696B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.92% (4,696B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.92% (4,696B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.92% (4,696B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.92% (4,696B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                           ->01.92% (4,696B) 0x4002FF6: main (solver.cpp:367)
+|                             
+->01.64% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.64% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.64% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->00.07% (180B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 25          2,103          244,792          202,812        41,980            0
+ 26          2,163          248,056          203,900        44,156            0
+ 27          2,223          233,944          199,196        34,748            0
+ 28          2,283          236,248          199,964        36,284            0
+ 29          2,343          243,520          202,388        41,132            0
+83.11% (202,388B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->30.28% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->30.28% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->30.28% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->30.28% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->30.28% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->30.28% (73,728B) 0x2: ???
+|           ->30.28% (73,728B) 0x1FFEFFFDB6: ???
+|             ->30.28% (73,728B) 0x1FFEFFFDBF: ???
+|               ->30.28% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->19.71% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->19.71% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->19.71% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->19.71% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->19.71% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->19.71% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.86% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.86% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.86% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->09.86% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->09.86% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->09.86% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->09.86% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->09.86% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->09.86% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->09.86% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->09.86% (24,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->09.86% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->09.86% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.86% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.86% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.86% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.86% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.86% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.86% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.29% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.29% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.29% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.29% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.29% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.29% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.29% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.29% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.29% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.64% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.64% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.57% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.57% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.57% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.57% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.57% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.57% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.57% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.29% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.29% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.84% (4,480B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.84% (4,480B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.84% (4,480B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.84% (4,480B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.84% (4,480B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.84% (4,480B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.84% (4,480B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.84% (4,480B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.84% (4,480B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.84% (4,480B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.84% (4,480B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.84% (4,480B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.84% (4,480B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.84% (4,480B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                           ->01.84% (4,480B) 0x4002FF6: main (solver.cpp:367)
+|                             
+->01.64% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.64% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->01.64% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.64% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.64% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.64% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.64% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.64% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.64% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.64% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.64% (4,000B) 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+|                 ->01.64% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|                   
+->00.07% (180B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 30          2,403          249,040          204,228        44,812            0
+ 31          2,463          278,080          229,904        48,176            0
+ 32          2,523          272,936          228,200        44,736            0
+ 33          2,583          270,536          227,400        43,136            0
+ 34          2,643          264,344          225,336        39,008            0
+85.24% (225,336B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->27.89% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->27.89% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->27.89% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->27.89% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->27.89% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->27.89% (73,728B) 0x2: ???
+|           ->27.89% (73,728B) 0x1FFEFFFDB6: ???
+|             ->27.89% (73,728B) 0x1FFEFFFDBF: ???
+|               ->27.89% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->18.16% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->18.16% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->18.16% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->18.16% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->18.16% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->18.16% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->18.16% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->18.16% (48,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|             | ->18.16% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|             |   
+|             ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|             
+->18.16% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->18.16% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->18.16% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->18.16% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->18.16% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->18.16% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.08% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.08% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.08% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.08% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.08% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.08% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.08% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.08% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.08% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.03% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.03% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.03% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.51% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.51% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.03% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.03% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.03% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.51% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.51% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.03% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.03% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.03% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.51% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.51% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.05% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.05% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.05% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.05% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.05% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.05% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.05% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.03% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.03% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.51% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.51% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.51% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.51% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.51% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.51% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.51% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.51% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.51% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.51% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.51% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.51% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.51% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.51% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.51% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.51% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.51% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.51% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.51% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.51% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.51% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.51% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.51% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.51% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.51% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.51% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.51% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.51% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.51% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.51% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.30% (3,424B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.30% (3,424B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.30% (3,424B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.30% (3,424B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.30% (3,424B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.30% (3,424B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.30% (3,424B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.30% (3,424B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.30% (3,424B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.30% (3,424B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.30% (3,424B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.30% (3,424B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.30% (3,424B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.30% (3,424B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|                         | ->01.30% (3,424B) 0x4002FF6: main (solver.cpp:367)
+|                         |   
+|                         ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|                         
+->00.07% (184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 35          2,703          255,968          222,544        33,424            0
+ 36          2,763          232,912          198,852        34,060            0
+ 37          2,823          238,816          200,820        37,996            0
+ 38          2,883          247,744          203,796        43,948            0
+ 39          2,943          278,080          229,904        48,176            0
+82.68% (229,904B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->26.51% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->26.51% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->26.51% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->26.51% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->26.51% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->26.51% (73,728B) 0x2: ???
+|           ->26.51% (73,728B) 0x1FFEFFFDB6: ???
+|             ->26.51% (73,728B) 0x1FFEFFFDBF: ???
+|               ->26.51% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->17.26% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->17.26% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->17.26% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->17.26% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->17.26% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->17.26% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->17.26% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->17.26% (48,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|             | ->17.26% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|             |   
+|             ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|             
+->17.26% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->17.26% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->17.26% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->17.26% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->17.26% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->17.26% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->08.63% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->08.63% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->08.63% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->08.63% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->08.63% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->08.63% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->08.63% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->08.63% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->08.63% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->02.88% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->02.88% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->02.88% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.44% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.44% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->02.88% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->02.88% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->02.88% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.44% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.44% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->02.88% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->02.88% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->02.88% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.44% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.44% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->05.75% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->05.75% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->05.75% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->05.75% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->05.75% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->05.75% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->05.75% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->02.88% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->02.88% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->02.87% (7,992B) 0x4006187: allocate (new_allocator.h:151)
+| ->02.87% (7,992B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->02.87% (7,992B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->02.87% (7,992B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->02.87% (7,992B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->02.87% (7,992B) 0x4006187: vector (stl_vector.h:633)
+|           ->02.87% (7,992B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->02.87% (7,992B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->02.87% (7,992B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->02.87% (7,992B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->02.87% (7,992B) 0x4005255: vector (stl_vector.h:636)
+|                     ->02.87% (7,992B) 0x4005255: Formula (solver.cpp:18)
+|                       ->02.87% (7,992B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->02.87% (7,992B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|                         | ->02.87% (7,992B) 0x4002FF6: main (solver.cpp:367)
+|                         |   
+|                         ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|                         
+->01.44% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.44% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.44% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.44% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.44% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.44% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.44% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.44% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.44% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.44% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.44% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.44% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.44% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.44% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.44% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.44% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.44% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.44% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.44% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.44% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.44% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.44% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.44% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.44% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.44% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.44% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.44% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.44% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.44% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.44% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->00.07% (184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 40          3,003          272,384          228,016        44,368            0
+ 41          3,063          264,464          225,376        39,088            0
+ 42          3,123          256,736          222,800        33,936            0
+ 43          3,183          232,336          198,660        33,676            0
+ 44          3,243          237,832          200,492        37,340            0
+84.30% (200,492B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->31.00% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->31.00% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->31.00% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->31.00% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->31.00% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->31.00% (73,728B) 0x2: ???
+|           ->31.00% (73,728B) 0x1FFEFFFDB6: ???
+|             ->31.00% (73,728B) 0x1FFEFFFDBF: ???
+|               ->31.00% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->20.18% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->20.18% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->20.18% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->20.18% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->20.18% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->20.18% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->10.09% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->10.09% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->10.09% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->10.09% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->10.09% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->10.09% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->10.09% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->10.09% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->10.09% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->10.09% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->10.09% (24,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->10.09% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->10.09% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->10.09% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->10.09% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->10.09% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->10.09% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->10.09% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->10.09% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.36% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.36% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.36% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.68% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.68% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.36% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.36% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.36% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.68% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.68% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.36% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.36% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.36% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.68% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.68% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.73% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.73% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.73% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.73% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.73% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.73% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.73% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.36% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.36% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.68% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.68% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.68% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.68% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.68% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.68% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.68% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.68% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.68% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.68% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.68% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.68% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.68% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.68% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.68% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.68% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.68% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.68% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.68% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.68% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.68% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.68% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.68% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.68% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.68% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.68% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.68% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.68% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.68% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.68% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.09% (2,584B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.09% (2,584B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.09% (2,584B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.09% (2,584B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.09% (2,584B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.09% (2,584B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.09% (2,584B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.09% (2,584B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.09% (2,584B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.09% (2,584B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.09% (2,584B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.09% (2,584B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.09% (2,584B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.09% (2,584B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|                         | ->01.09% (2,584B) 0x4002FF6: main (solver.cpp:367)
+|                         |   
+|                         ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|                         
+->00.08% (180B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 45          3,303          245,248          202,964        42,284            0
+ 46          3,363          254,104          205,912        48,192            0
+ 47          3,423          273,224          228,296        44,928            0
+ 48          3,483          267,440          226,368        41,072            0
+ 49          3,543          263,960          225,208        38,752            0
+85.32% (225,208B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->27.93% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->27.93% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->27.93% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->27.93% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->27.93% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->27.93% (73,728B) 0x2: ???
+|           ->27.93% (73,728B) 0x1FFEFFFDB6: ???
+|             ->27.93% (73,728B) 0x1FFEFFFDBF: ???
+|               ->27.93% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->18.18% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->18.18% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->18.18% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->18.18% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->18.18% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->18.18% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->18.18% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->18.18% (48,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|             | ->18.18% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|             |   
+|             ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|             
+->18.18% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->18.18% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->18.18% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->18.18% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->18.18% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->18.18% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.09% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.09% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.09% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.09% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.09% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.09% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.09% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.09% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.09% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.03% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.03% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.03% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.52% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.52% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.03% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.03% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.03% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.52% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.52% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.03% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.03% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.03% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.52% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.52% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.06% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.06% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.06% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.06% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.06% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.06% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.06% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.03% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.03% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.52% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.52% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.52% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.52% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.52% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.52% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.52% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.52% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.52% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.52% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.52% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.52% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.52% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.52% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.52% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.52% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.52% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.52% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.52% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.52% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.52% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.52% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.52% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.52% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.52% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.52% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.52% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.52% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.52% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.52% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.25% (3,296B) 0x4006187: allocate (new_allocator.h:151)
+| ->01.25% (3,296B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->01.25% (3,296B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->01.25% (3,296B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->01.25% (3,296B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->01.25% (3,296B) 0x4006187: vector (stl_vector.h:633)
+|           ->01.25% (3,296B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->01.25% (3,296B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->01.25% (3,296B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->01.25% (3,296B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->01.25% (3,296B) 0x4005255: vector (stl_vector.h:636)
+|                     ->01.25% (3,296B) 0x4005255: Formula (solver.cpp:18)
+|                       ->01.25% (3,296B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->01.25% (3,296B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|                         | ->01.25% (3,296B) 0x4002FF6: main (solver.cpp:367)
+|                         |   
+|                         ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|                         
+->00.07% (184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 50          3,585          262,280          224,648        37,632            0
+ 51          3,627          260,480          224,048        36,432            0
+ 52          3,669          257,864          223,176        34,688            0
+ 53          3,711          254,888          222,184        32,704            0
+ 54          3,753          257,624          223,096        34,528            0
+ 55          3,795          254,528          222,064        32,464            0
+ 56          3,837          235,696          199,780        35,916            0
+ 57          3,879          240,448          201,364        39,084            0
+ 58          3,921          242,224          201,956        40,268            0
+ 59          3,963          245,272          202,972        42,300            0
+82.75% (202,972B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->30.06% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->30.06% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->30.06% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->30.06% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->30.06% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->30.06% (73,728B) 0x2: ???
+|           ->30.06% (73,728B) 0x1FFEFFFDB6: ???
+|             ->30.06% (73,728B) 0x1FFEFFFDBF: ???
+|               ->30.06% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->19.57% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->19.57% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->19.57% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->19.57% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->19.57% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->19.57% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.79% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.79% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.79% (24,000B) 0x4005237: allocate (new_allocator.h:151)
+| ->09.79% (24,000B) 0x4005237: allocate (alloc_traits.h:614)
+|   ->09.79% (24,000B) 0x4005237: _M_allocate (stl_vector.h:387)
+|     ->09.79% (24,000B) 0x4005237: _M_create_storage (stl_vector.h:405)
+|       ->09.79% (24,000B) 0x4005237: _Vector_base (stl_vector.h:341)
+|         ->09.79% (24,000B) 0x4005237: vector (stl_vector.h:633)
+|           ->09.79% (24,000B) 0x4005237: Formula (solver.cpp:18)
+|             ->09.79% (24,000B) 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->09.79% (24,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->09.79% (24,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->09.79% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.79% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.79% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.79% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.79% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.79% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.79% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.26% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.26% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.26% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.63% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.63% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.26% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.26% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.26% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.63% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.63% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.26% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.26% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.26% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.63% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.63% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.52% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.52% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.52% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.52% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.52% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.52% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.52% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.26% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.26% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->02.06% (5,064B) 0x4006187: allocate (new_allocator.h:151)
+| ->02.06% (5,064B) 0x4006187: allocate (alloc_traits.h:614)
+|   ->02.06% (5,064B) 0x4006187: _M_allocate (stl_vector.h:387)
+|     ->02.06% (5,064B) 0x4006187: _M_create_storage (stl_vector.h:405)
+|       ->02.06% (5,064B) 0x4006187: _Vector_base (stl_vector.h:341)
+|         ->02.06% (5,064B) 0x4006187: vector (stl_vector.h:633)
+|           ->02.06% (5,064B) 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+|             ->02.06% (5,064B) 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+|               ->02.06% (5,064B) 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+|                 ->02.06% (5,064B) 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+|                   ->02.06% (5,064B) 0x4005255: vector (stl_vector.h:636)
+|                     ->02.06% (5,064B) 0x4005255: Formula (solver.cpp:18)
+|                       ->02.06% (5,064B) 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|                         ->02.06% (5,064B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|                         | ->02.06% (5,064B) 0x4002FF6: main (solver.cpp:367)
+|                         |   
+|                         ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|                         
+->01.63% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.63% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.63% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.63% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.63% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.63% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.63% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.63% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.63% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.63% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.63% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.63% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.63% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.63% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.63% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.63% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.63% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.63% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.63% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.63% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.63% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.63% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.63% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.63% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.63% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.63% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.63% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.63% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.63% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.63% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->00.07% (180B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 60          4,005          244,984          202,876        42,108            0
+ 61          4,047          247,888          203,844        44,044            0
+ 62          4,089          250,984          204,876        46,108            0
+ 63          4,131          278,032          229,888        48,144            0
+ 64          4,173          273,536          228,400        45,136            0
+ 65          4,215          270,416          227,360        43,056            0
+ 66          4,257          266,312          225,992        40,320            0
+ 67          4,299          263,720          225,128        38,592            0
+ 68          4,341          260,576          224,080        36,496            0
+ 69          4,383          258,272          223,312        34,960            0
+86.46% (223,312B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->28.55% (73,728B) 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+| ->28.55% (73,728B) 0x40107CE: call_init.part.0 (dl-init.c:74)
+|   ->28.55% (73,728B) 0x40108E3: call_init (dl-init.c:120)
+|     ->28.55% (73,728B) 0x40108E3: _dl_init (dl-init.c:121)
+|       ->28.55% (73,728B) 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->28.55% (73,728B) 0x2: ???
+|           ->28.55% (73,728B) 0x1FFEFFFDB6: ???
+|             ->28.55% (73,728B) 0x1FFEFFFDBF: ???
+|               ->28.55% (73,728B) 0x1FFEFFFDCD: ???
+|                 
+->18.59% (48,000B) 0x4005342: allocate (new_allocator.h:151)
+| ->18.59% (48,000B) 0x4005342: allocate (alloc_traits.h:614)
+|   ->18.59% (48,000B) 0x4005342: _M_allocate (stl_vector.h:387)
+|     ->18.59% (48,000B) 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+|       ->18.59% (48,000B) 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+|         ->18.59% (48,000B) 0x4005342: push_back (stl_vector.h:1434)
+|           ->18.59% (48,000B) 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+|             ->18.59% (48,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|             | ->18.59% (48,000B) 0x4002FF6: main (solver.cpp:367)
+|             |   
+|             ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|             
+->18.59% (48,000B) 0x4005E78: allocate (new_allocator.h:151)
+| ->18.59% (48,000B) 0x4005E78: allocate (alloc_traits.h:614)
+|   ->18.59% (48,000B) 0x4005E78: _M_allocate (stl_vector.h:387)
+|     ->18.59% (48,000B) 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+|       ->18.59% (48,000B) 0x4004153: resize (stl_vector.h:1146)
+|         ->18.59% (48,000B) 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+|           ->09.29% (24,000B) 0x4002F84: main (solver.cpp:358)
+|           | 
+|           ->09.29% (24,000B) 0x4002FC2: main (solver.cpp:359)
+|             
+->09.29% (24,000B) 0x4005C23: allocate (new_allocator.h:151)
+| ->09.29% (24,000B) 0x4005C23: allocate (alloc_traits.h:614)
+|   ->09.29% (24,000B) 0x4005C23: _M_allocate (stl_vector.h:387)
+|     ->09.29% (24,000B) 0x4005C23: _M_create_storage (stl_vector.h:405)
+|       ->09.29% (24,000B) 0x4005C23: _Vector_base (stl_vector.h:341)
+|         ->09.29% (24,000B) 0x4005C23: vector (stl_vector.h:601)
+|           ->09.29% (24,000B) 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+|             ->03.10% (8,000B) 0x4003F5A: assign (stl_vector.h:876)
+|             | ->03.10% (8,000B) 0x4003F5A: recalculate_stats (solver.cpp:31)
+|             |   ->03.10% (8,000B) 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.55% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.55% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.10% (8,000B) 0x4003F73: assign (stl_vector.h:876)
+|             | ->03.10% (8,000B) 0x4003F73: recalculate_stats (solver.cpp:32)
+|             |   ->03.10% (8,000B) 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|             |     ->01.55% (4,000B) 0x4002F84: main (solver.cpp:358)
+|             |     | 
+|             |     ->01.55% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|             |       
+|             ->03.10% (8,000B) 0x4003F8C: assign (stl_vector.h:876)
+|               ->03.10% (8,000B) 0x4003F8C: recalculate_stats (solver.cpp:33)
+|                 ->03.10% (8,000B) 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+|                   ->01.55% (4,000B) 0x4002F84: main (solver.cpp:358)
+|                   | 
+|                   ->01.55% (4,000B) 0x4002FC2: main (solver.cpp:359)
+|                     
+->06.20% (16,000B) 0x400606B: allocate (new_allocator.h:151)
+| ->06.20% (16,000B) 0x400606B: allocate (alloc_traits.h:614)
+|   ->06.20% (16,000B) 0x400606B: _M_allocate (stl_vector.h:387)
+|     ->06.20% (16,000B) 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+|       ->06.20% (16,000B) 0x4003EE9: emplace_back<int> (vector.tcc:123)
+|         ->06.20% (16,000B) 0x4003EE9: push_back (stl_vector.h:1434)
+|           ->06.20% (16,000B) 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+|             ->03.10% (8,000B) 0x4002F84: main (solver.cpp:358)
+|             | 
+|             ->03.10% (8,000B) 0x4002FC2: main (solver.cpp:359)
+|               
+->01.55% (4,000B) 0x4005192: allocate (new_allocator.h:151)
+| ->01.55% (4,000B) 0x4005192: allocate (alloc_traits.h:614)
+|   ->01.55% (4,000B) 0x4005192: _M_allocate (stl_vector.h:387)
+|     ->01.55% (4,000B) 0x4005192: _M_create_storage (stl_vector.h:405)
+|       ->01.55% (4,000B) 0x4005192: _Vector_base (stl_vector.h:341)
+|         ->01.55% (4,000B) 0x4005192: vector (stl_vector.h:633)
+|           ->01.55% (4,000B) 0x4005192: Formula (solver.cpp:18)
+|             ->01.55% (4,000B) 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.55% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.55% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.55% (4,000B) 0x40051C7: allocate (new_allocator.h:151)
+| ->01.55% (4,000B) 0x40051C7: allocate (alloc_traits.h:614)
+|   ->01.55% (4,000B) 0x40051C7: _M_allocate (stl_vector.h:387)
+|     ->01.55% (4,000B) 0x40051C7: _M_create_storage (stl_vector.h:405)
+|       ->01.55% (4,000B) 0x40051C7: _Vector_base (stl_vector.h:341)
+|         ->01.55% (4,000B) 0x40051C7: vector (stl_vector.h:633)
+|           ->01.55% (4,000B) 0x40051C7: Formula (solver.cpp:18)
+|             ->01.55% (4,000B) 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.55% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.55% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->01.55% (4,000B) 0x40051FC: allocate (new_allocator.h:151)
+| ->01.55% (4,000B) 0x40051FC: allocate (alloc_traits.h:614)
+|   ->01.55% (4,000B) 0x40051FC: _M_allocate (stl_vector.h:387)
+|     ->01.55% (4,000B) 0x40051FC: _M_create_storage (stl_vector.h:405)
+|       ->01.55% (4,000B) 0x40051FC: _Vector_base (stl_vector.h:341)
+|         ->01.55% (4,000B) 0x40051FC: vector (stl_vector.h:633)
+|           ->01.55% (4,000B) 0x40051FC: Formula (solver.cpp:18)
+|             ->01.55% (4,000B) 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+|               ->01.55% (4,000B) 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+|               | ->01.55% (4,000B) 0x4002FF6: main (solver.cpp:367)
+|               |   
+|               ->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+|               
+->00.61% (1,584B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n       time(ms)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 70          4,425          256,136          222,600        33,536            0
+ 71          4,467          231,496          198,380        33,116            0
+ 72          4,509          236,008          199,884        36,124            0

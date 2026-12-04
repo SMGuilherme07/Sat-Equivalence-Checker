@@ -1,27 +1,27 @@
-==1064== Cachegrind, a high-precision tracing profiler
-==1064== Copyright (C) 2002-2024, and GNU GPL'd, by Nicholas Nethercote et al.
-==1064== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
-==1064== Command: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
-==1064== Parent PID: 1061
-==1064== 
---1064-- warning: L3 cache found, using its data for the LL simulation.
-==1064== 
-==1064== I refs:        2,958,817,439
-==1064== I1  misses:            2,805
-==1064== LLi misses:            2,513
-==1064== I1  miss rate:          0.00%
-==1064== LLi miss rate:          0.00%
-==1064== 
-==1064== D refs:        1,083,820,596  (679,977,324 rd   + 403,843,272 wr)
-==1064== D1  misses:       26,657,016  ( 19,076,739 rd   +   7,580,277 wr)
-==1064== LLd misses:           18,009  (      8,236 rd   +       9,773 wr)
-==1064== D1  miss rate:           2.5% (        2.8%     +         1.9%  )
-==1064== LLd miss rate:           0.0% (        0.0%     +         0.0%  )
-==1064== 
-==1064== LL refs:          26,659,821  ( 19,079,544 rd   +   7,580,277 wr)
-==1064== LL misses:            20,522  (     10,749 rd   +       9,773 wr)
-==1064== LL miss rate:            0.0% (        0.0%     +         0.0%  )
-==1064== 
-==1064== Branches:        483,891,553  (447,571,747 cond +  36,319,806 ind)
-==1064== Mispredicts:      13,266,676  (  1,149,189 cond +  12,117,487 ind)
-==1064== Mispred rate:            2.7% (        0.3%     +        33.4%   )
+==2365== Cachegrind, a high-precision tracing profiler
+==2365== Copyright (C) 2002-2024, and GNU GPL'd, by Nicholas Nethercote et al.
+==2365== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==2365== Command: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
+==2365== Parent PID: 2356
+==2365== 
+--2365-- warning: L3 cache found, using its data for the LL simulation.
+==2365== 
+==2365== I refs:        1,252,815,759
+==2365== I1  misses:            2,756
+==2365== LLi misses:            2,474
+==2365== I1  miss rate:          0.00%
+==2365== LLi miss rate:          0.00%
+==2365== 
+==2365== D refs:          408,090,516  (259,471,047 rd   + 148,619,469 wr)
+==2365== D1  misses:       14,128,391  ( 10,881,256 rd   +   3,247,135 wr)
+==2365== LLd misses:           13,208  (      8,238 rd   +       4,970 wr)
+==2365== D1  miss rate:           3.5% (        4.2%     +         2.2%  )
+==2365== LLd miss rate:           0.0% (        0.0%     +         0.0%  )
+==2365== 
+==2365== LL refs:          14,131,147  ( 10,884,012 rd   +   3,247,135 wr)
+==2365== LL misses:            15,682  (     10,712 rd   +       4,970 wr)
+==2365== LL miss rate:            0.0% (        0.0%     +         0.0%  )
+==2365== 
+==2365== Branches:        200,973,360  (188,839,600 cond +  12,133,760 ind)
+==2365== Mispredicts:       4,873,964  (    820,493 cond +   4,053,471 ind)
+==2365== Mispred rate:            2.4% (        0.4%     +        33.4%   )

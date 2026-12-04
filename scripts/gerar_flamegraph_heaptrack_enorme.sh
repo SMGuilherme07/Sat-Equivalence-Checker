@@ -5,7 +5,9 @@ cd -- "$(dirname -- "$0")/.."
 
 PASTA="resultados_heaptrack/enorme"
 
-heaptrack_print "$PASTA/heaptrack_enorme.gz" \
+DADOS=$(ls "$PASTA"/heaptrack_enorme.* | head -n 1)
+
+heaptrack_print "$DADOS" \
     -F "$PASTA/pilhas_alocacoes.txt" \
     > "$PASTA/relatorio_flamegraph.txt"
 
@@ -15,5 +17,3 @@ perl ferramentas/FlameGraph/flamegraph.pl \
     --countname allocations \
     "$PASTA/pilhas_alocacoes.txt" \
     > "$PASTA/flamegraph_alocacoes.svg"
-
-echo "Gerado: $PASTA/flamegraph_alocacoes.svg"

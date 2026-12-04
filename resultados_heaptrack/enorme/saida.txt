@@ -4,3 +4,5 @@ Iguais (Equivalentes)
 Heaptrack finished! Now run the following to investigate the data:
 
   heaptrack --analyze "/mnt/c/Users/guims/Desktop/Computacao Paralela/resultados_heaptrack/enorme/heaptrack_enorme.gz"
+
+heaptrack_gui detected, automatically opening the file...

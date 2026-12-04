@@ -10,7 +10,7 @@ mkdir -p "$PASTA"
 
 # Converte o relatorio corrigido em grafo.
 "$HOME/.venvs/profiling/bin/gprof2dot" -f prof -s \
-    resultados_gprof/enorme/relatorio_gprof_corrigido.txt \
+    resultados_gprof/enorme/relatorio_gprof.txt \
     -o "$PASTA/chamadas.dot"
 
 # Gera as imagens.

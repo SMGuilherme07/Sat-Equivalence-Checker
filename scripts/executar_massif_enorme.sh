@@ -1,15 +1,20 @@
 #!/usr/bin/env bash
 set -e
+set -o pipefail
 
-# Vai para a raiz do projeto.
 cd -- "$(dirname -- "$0")/.."
 
-mkdir -p resultados_massif/enorme
+PASTA="resultados_massif/enorme"
+mkdir -p "$PASTA"
+rm -f "$PASTA"/massif.out* "$PASTA"/ms_print.txt
 
 g++ -std=c++17 -O2 -g solver.cpp -o solver
 
 valgrind --tool=massif \
     --time-unit=ms \
-    --massif-out-file=resultados_massif/enorme/massif.out \
+    --massif-out-file="$PASTA/massif.out" \
+    --log-file="$PASTA/valgrind.log" \
     ./solver enorme/f1.cnf enorme/f2_equivalente.cnf \
-    > resultados_massif/enorme/saida.txt
+    > "$PASTA/saida.txt"
+
+ms_print "$PASTA/massif.out" > "$PASTA/ms_print.txt"

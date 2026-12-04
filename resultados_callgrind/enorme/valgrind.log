@@ -1,12 +1,12 @@
-==1113== Callgrind, a call-graph generating cache profiler
-==1113== Copyright (C) 2002-2017, and GNU GPL'd, by Josef Weidendorfer et al.
-==1113== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
-==1113== Command: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
-==1113== Parent PID: 1110
-==1113== 
-==1113== For interactive control, run 'callgrind_control -h'.
-==1113== 
-==1113== Events    : Ir
-==1113== Collected : 2946689037
-==1113== 
-==1113== I   refs:      2,946,689,037
+==2299== Callgrind, a call-graph generating cache profiler
+==2299== Copyright (C) 2002-2017, and GNU GPL'd, by Josef Weidendorfer et al.
+==2299== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==2299== Command: ./solver enorme/f1.cnf enorme/f2_equivalente.cnf
+==2299== Parent PID: 2290
+==2299== 
+==2299== For interactive control, run 'callgrind_control -h'.
+==2299== 
+==2299== Events    : Ir
+==2299== Collected : 1248772135
+==2299== 
+==2299== I   refs:      1,248,772,135

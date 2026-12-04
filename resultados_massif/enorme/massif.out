@@ -12,7 +12,7 @@ heap_tree=empty
 #-----------
 snapshot=1
 #-----------
-time=449
+time=475
 mem_heap_B=73728
 mem_heap_extra_B=8
 mem_stacks_B=0
@@ -20,1597 +20,1741 @@ heap_tree=empty
 #-----------
 snapshot=2
 #-----------
-time=499
-mem_heap_B=406036
-mem_heap_extra_B=112436
+time=517
+mem_heap_B=253912
+mem_heap_extra_B=48200
 mem_stacks_B=0
 heap_tree=peak
-n9: 406036 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 96096 0x4004D27: allocate (new_allocator.h:151)
-  n1: 96096 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 96096 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 96096 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n4: 96096 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n1: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-      n1: 24048 0x40059BA: Formula (solver.cpp:35)
-       n1: 24048 0x40059BA: is_sat (solver.cpp:297)
-        n1: 24048 0x40059BA: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-         n1: 24048 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-          n0: 24048 0x4003585: main (solver.cpp:377)
-      n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+n11: 253912 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
   n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
    n1: 73728 0x40108E3: call_init (dl-init.c:120)
     n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
      n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
       n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 60000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 60000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 60000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 60000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 60000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 36000 in 9 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n1: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 48000 0x4003585: main (solver.cpp:377)
- n1: 40016 0x4004D57: allocate (new_allocator.h:151)
-  n1: 40016 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 40016 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 40016 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 40016 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 40016 0x4004D57: vector (stl_vector.h:633)
-       n1: 40016 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 40016 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 40016 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 40016 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 40016 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n4: 40016 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8008 0x40058B3: Formula (solver.cpp:35)
-              n1: 8008 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-               n1: 8008 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-                n0: 8008 0x4003585: main (solver.cpp:377)
-             n1: 8008 0x40059BA: Formula (solver.cpp:35)
-              n1: 8008 0x40059BA: is_sat (solver.cpp:297)
-               n1: 8008 0x40059BA: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-                n1: 8008 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-                 n0: 8008 0x4003585: main (solver.cpp:377)
-             n1: 8000 0x4005D5C: Formula (solver.cpp:35)
-              n1: 8000 0x4005D5C: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-               n0: 8000 0x4003585: main (solver.cpp:377)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 11 places, all below massif's threshold (1.00%)
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n1: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n1: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 8000 0x4006187: allocate (new_allocator.h:151)
+  n1: 8000 0x4006187: allocate (alloc_traits.h:614)
+   n1: 8000 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 8000 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 8000 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 8000 0x4006187: vector (stl_vector.h:633)
+       n1: 8000 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 8000 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 8000 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 8000 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 8000 0x4005255: vector (stl_vector.h:636)
+            n1: 8000 0x4005255: Formula (solver.cpp:18)
+             n1: 8000 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 8000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+               n0: 8000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n1: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n1: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n1: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n0: 184 in 8 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=3
 #-----------
-time=665
-mem_heap_B=348900
-mem_heap_extra_B=86164
+time=629
+mem_heap_B=225872
+mem_heap_extra_B=40080
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=4
 #-----------
-time=921
-mem_heap_B=351156
-mem_heap_extra_B=90676
+time=693
+mem_heap_B=224608
+mem_heap_extra_B=37552
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 224608 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n1: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n1: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n1: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n1: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 2696 0x4006187: allocate (new_allocator.h:151)
+  n1: 2696 0x4006187: allocate (alloc_traits.h:614)
+   n1: 2696 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 2696 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 2696 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 2696 0x4006187: vector (stl_vector.h:633)
+       n1: 2696 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 2696 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 2696 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 2696 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 2696 0x4005255: vector (stl_vector.h:636)
+            n1: 2696 0x4005255: Formula (solver.cpp:18)
+             n1: 2696 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 2696 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+               n0: 2696 0x4002FF6: main (solver.cpp:367)
+ n0: 184 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=5
 #-----------
-time=1265
-mem_heap_B=402256
-mem_heap_extra_B=104864
+time=757
+mem_heap_B=222328
+mem_heap_extra_B=32992
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=6
 #-----------
-time=1521
-mem_heap_B=394452
-mem_heap_extra_B=105228
+time=821
+mem_heap_B=199276
+mem_heap_extra_B=34908
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=7
 #-----------
-time=1777
-mem_heap_B=395620
-mem_heap_extra_B=107564
+time=885
+mem_heap_B=202052
+mem_heap_extra_B=40460
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=8
 #-----------
-time=2033
-mem_heap_B=399608
-mem_heap_extra_B=99568
+time=949
+mem_heap_B=204164
+mem_heap_extra_B=44684
 mem_stacks_B=0
-heap_tree=detailed
-n9: 399608 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 96096 0x4004D27: allocate (new_allocator.h:151)
-  n1: 96096 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 96096 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 96096 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n4: 96096 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n1: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-      n1: 24048 0x40059BA: Formula (solver.cpp:35)
-       n1: 24048 0x40059BA: is_sat (solver.cpp:297)
-        n1: 24048 0x40059BA: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-         n1: 24048 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-          n0: 24048 0x4003585: main (solver.cpp:377)
-      n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 60000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 60000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 60000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 60000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 60000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 36000 in 9 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n1: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 48000 0x4003585: main (solver.cpp:377)
- n1: 33588 0x4004D57: allocate (new_allocator.h:151)
-  n1: 33588 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 33588 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 33588 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 33588 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 33588 0x4004D57: vector (stl_vector.h:633)
-       n1: 33588 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 33588 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 33588 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 33588 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 33588 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n4: 33588 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8008 0x40058B3: Formula (solver.cpp:35)
-              n1: 8008 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-               n1: 8008 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-                n0: 8008 0x4003585: main (solver.cpp:377)
-             n1: 8000 0x4005D5C: Formula (solver.cpp:35)
-              n1: 8000 0x4005D5C: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 1580 in 1 place, below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 11 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=9
 #-----------
-time=2289
-mem_heap_B=282412
-mem_heap_extra_B=73228
+time=1013
+mem_heap_B=229496
+mem_heap_extra_B=47328
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=10
 #-----------
-time=2545
-mem_heap_B=399040
-mem_heap_extra_B=98432
+time=1077
+mem_heap_B=227304
+mem_heap_extra_B=42944
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=11
 #-----------
-time=2801
-mem_heap_B=400160
-mem_heap_extra_B=100672
+time=1141
+mem_heap_B=225904
+mem_heap_extra_B=40144
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=12
 #-----------
-time=3057
-mem_heap_B=350236
-mem_heap_extra_B=88836
+time=1205
+mem_heap_B=224160
+mem_heap_extra_B=36656
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=13
 #-----------
-time=3313
-mem_heap_B=279108
-mem_heap_extra_B=66620
+time=1269
+mem_heap_B=223408
+mem_heap_extra_B=35152
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=14
 #-----------
-time=3569
-mem_heap_B=391556
-mem_heap_extra_B=99436
+time=1383
+mem_heap_B=201196
+mem_heap_extra_B=38748
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=15
 #-----------
-time=3965
-mem_heap_B=400416
-mem_heap_extra_B=101184
+time=1503
+mem_heap_B=199316
+mem_heap_extra_B=34988
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=16
 #-----------
-time=4365
-mem_heap_B=313980
-mem_heap_extra_B=72404
+time=1563
+mem_heap_B=199916
+mem_heap_extra_B=36188
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=17
 #-----------
-time=4765
-mem_heap_B=394004
-mem_heap_extra_B=104332
+time=1623
+mem_heap_B=201524
+mem_heap_extra_B=39404
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=18
 #-----------
-time=4965
-mem_heap_B=278444
-mem_heap_extra_B=65292
+time=1683
+mem_heap_B=203700
+mem_heap_extra_B=43756
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=19
 #-----------
-time=5165
-mem_heap_B=356740
-mem_heap_extra_B=85884
+time=1743
+mem_heap_B=205596
+mem_heap_extra_B=47548
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 205596 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n1: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 7688 0x4006187: allocate (new_allocator.h:151)
+  n1: 7688 0x4006187: allocate (alloc_traits.h:614)
+   n1: 7688 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 7688 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 7688 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 7688 0x4006187: vector (stl_vector.h:633)
+       n1: 7688 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 7688 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 7688 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 7688 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 7688 0x4005255: vector (stl_vector.h:636)
+            n1: 7688 0x4005255: Formula (solver.cpp:18)
+             n1: 7688 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 7688 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+               n0: 7688 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n1: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n1: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n1: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n0: 180 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=20
 #-----------
-time=5365
-mem_heap_B=390740
-mem_heap_extra_B=97804
+time=1803
+mem_heap_B=203724
+mem_heap_extra_B=43804
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=21
 #-----------
-time=5565
-mem_heap_B=313924
-mem_heap_extra_B=72292
+time=1863
+mem_heap_B=204660
+mem_heap_extra_B=45676
 mem_stacks_B=0
-heap_tree=detailed
-n9: 313924 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 48000 0x4004D27: allocate (new_allocator.h:151)
-  n1: 48000 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 48000 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n2: 48000 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n1: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x4005D9E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 48000 0x4003585: main (solver.cpp:377)
- n1: 36000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 36000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 36000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 36000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n7: 36000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n2: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n2: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n1: 4000 0x4005D43: Formula (solver.cpp:34)
-       n1: 4000 0x4005D43: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n1: 4000 0x4005D70: Formula (solver.cpp:36)
-       n1: 4000 0x4005D70: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n1: 4000 0x4005D84: Formula (solver.cpp:37)
-       n1: 4000 0x4005D84: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n0: 0 in 6 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n2: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n2: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n2: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
- n1: 20000 0x4004D57: allocate (new_allocator.h:151)
-  n1: 20000 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 20000 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 20000 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 20000 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 20000 0x4004D57: vector (stl_vector.h:633)
-       n1: 20000 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 20000 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 20000 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 20000 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 20000 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 20000 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 4000 0x4005D5C: Formula (solver.cpp:35)
-              n1: 4000 0x4005D5C: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:339)
-               n0: 4000 0x4003585: main (solver.cpp:377)
-             n0: 0 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 11 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=22
 #-----------
-time=5765
-mem_heap_B=393252
-mem_heap_extra_B=102828
+time=1923
+mem_heap_B=204124
+mem_heap_extra_B=44604
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=23
 #-----------
-time=5965
-mem_heap_B=311220
-mem_heap_extra_B=66884
+time=1983
+mem_heap_B=203476
+mem_heap_extra_B=43308
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=24
 #-----------
-time=6165
-mem_heap_B=356892
-mem_heap_extra_B=86188
+time=2043
+mem_heap_B=202604
+mem_heap_extra_B=41564
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 202604 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n1: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4696 0x4006187: allocate (new_allocator.h:151)
+  n1: 4696 0x4006187: allocate (alloc_traits.h:614)
+   n1: 4696 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 4696 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 4696 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 4696 0x4006187: vector (stl_vector.h:633)
+       n1: 4696 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 4696 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 4696 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 4696 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 4696 0x4005255: vector (stl_vector.h:636)
+            n1: 4696 0x4005255: Formula (solver.cpp:18)
+             n1: 4696 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 4696 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+               n0: 4696 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n1: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n1: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n1: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n0: 180 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=25
 #-----------
-time=6365
-mem_heap_B=393316
-mem_heap_extra_B=102956
+time=2103
+mem_heap_B=202812
+mem_heap_extra_B=41980
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=26
 #-----------
-time=6565
-mem_heap_B=346076
-mem_heap_extra_B=80516
+time=2163
+mem_heap_B=203900
+mem_heap_extra_B=44156
 mem_stacks_B=0
-heap_tree=detailed
-n9: 346076 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 72048 0x4004D27: allocate (new_allocator.h:151)
-  n1: 72048 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 72048 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 72048 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n3: 72048 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-        n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 40000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 40000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 40000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 40000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 40000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 16000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 24104 0x4004D57: allocate (new_allocator.h:151)
-  n1: 24104 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 24104 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 24104 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 24104 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 24104 0x4004D57: vector (stl_vector.h:633)
-       n1: 24104 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 24104 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 24104 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 24104 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 24104 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 24104 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 104 in 3 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=27
 #-----------
-time=6765
-mem_heap_B=313380
-mem_heap_extra_B=71204
+time=2223
+mem_heap_B=199196
+mem_heap_extra_B=34748
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=28
 #-----------
-time=6965
-mem_heap_B=402560
-mem_heap_extra_B=105472
+time=2283
+mem_heap_B=199964
+mem_heap_extra_B=36284
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=29
 #-----------
-time=7165
-mem_heap_B=350892
-mem_heap_extra_B=90148
+time=2343
+mem_heap_B=202388
+mem_heap_extra_B=41132
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 202388 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n1: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4480 0x4006187: allocate (new_allocator.h:151)
+  n1: 4480 0x4006187: allocate (alloc_traits.h:614)
+   n1: 4480 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 4480 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 4480 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 4480 0x4006187: vector (stl_vector.h:633)
+       n1: 4480 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 4480 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 4480 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 4480 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 4480 0x4005255: vector (stl_vector.h:636)
+            n1: 4480 0x4005255: Formula (solver.cpp:18)
+             n1: 4480 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 4480 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+               n0: 4480 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n1: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n1: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n1: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x40058C3: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:325)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+ n0: 180 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=30
 #-----------
-time=7365
-mem_heap_B=278724
-mem_heap_extra_B=65852
+time=2403
+mem_heap_B=204228
+mem_heap_extra_B=44812
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=31
 #-----------
-time=7565
-mem_heap_B=355764
-mem_heap_extra_B=83932
+time=2463
+mem_heap_B=229904
+mem_heap_extra_B=48176
 mem_stacks_B=0
-heap_tree=detailed
-n9: 355764 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 72048 0x4004D27: allocate (new_allocator.h:151)
-  n1: 72048 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 72048 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 72048 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n3: 72048 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-        n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 48000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 48000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 48000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 48000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 24000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 25792 0x4004D57: allocate (new_allocator.h:151)
-  n1: 25792 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 25792 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 25792 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 25792 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 25792 0x4004D57: vector (stl_vector.h:633)
-       n1: 25792 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 25792 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 25792 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 25792 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 25792 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 25792 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 1792 in 3 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=32
 #-----------
-time=7765
-mem_heap_B=402104
-mem_heap_extra_B=104560
+time=2523
+mem_heap_B=228200
+mem_heap_extra_B=44736
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=33
 #-----------
-time=7965
-mem_heap_B=348660
-mem_heap_extra_B=85684
+time=2583
+mem_heap_B=227400
+mem_heap_extra_B=43136
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=34
 #-----------
-time=8165
-mem_heap_B=310628
-mem_heap_extra_B=65700
+time=2643
+mem_heap_B=225336
+mem_heap_extra_B=39008
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 225336 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n2: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 3424 0x4006187: allocate (new_allocator.h:151)
+  n1: 3424 0x4006187: allocate (alloc_traits.h:614)
+   n1: 3424 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 3424 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 3424 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 3424 0x4006187: vector (stl_vector.h:633)
+       n1: 3424 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 3424 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 3424 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 3424 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 3424 0x4005255: vector (stl_vector.h:636)
+            n1: 3424 0x4005255: Formula (solver.cpp:18)
+             n2: 3424 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 3424 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+               n0: 3424 0x4002FF6: main (solver.cpp:367)
+              n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 184 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=35
 #-----------
-time=8365
-mem_heap_B=355100
-mem_heap_extra_B=82604
+time=2703
+mem_heap_B=222544
+mem_heap_extra_B=33424
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=36
 #-----------
-time=8565
-mem_heap_B=399344
-mem_heap_extra_B=99040
+time=2763
+mem_heap_B=198852
+mem_heap_extra_B=34060
 mem_stacks_B=0
-heap_tree=detailed
-n9: 399344 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 96096 0x4004D27: allocate (new_allocator.h:151)
-  n1: 96096 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 96096 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 96096 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n4: 96096 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-        n0: 0 in 1 place, below massif's threshold (1.00%)
-      n1: 24048 0x40059BA: Formula (solver.cpp:35)
-       n1: 24048 0x40059BA: is_sat (solver.cpp:297)
-        n2: 24048 0x40059BA: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-         n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-          n0: 24048 0x4003585: main (solver.cpp:377)
-         n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 2 places, all below massif's threshold (1.00%)
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 60000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 60000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 60000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 60000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 60000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 36000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 33324 0x4004D57: allocate (new_allocator.h:151)
-  n1: 33324 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 33324 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 33324 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 33324 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 33324 0x4004D57: vector (stl_vector.h:633)
-       n1: 33324 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 33324 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 33324 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 33324 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 33324 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n4: 33324 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8008 0x40058B3: Formula (solver.cpp:35)
-              n2: 8008 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-               n1: 8008 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-                n0: 8008 0x4003585: main (solver.cpp:377)
-               n0: 0 in 1 place, below massif's threshold (1.00%)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 1316 in 2 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=37
 #-----------
-time=8765
-mem_heap_B=395380
-mem_heap_extra_B=107084
+time=2823
+mem_heap_B=200820
+mem_heap_extra_B=37996
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=38
 #-----------
-time=8965
-mem_heap_B=281668
-mem_heap_extra_B=71740
+time=2883
+mem_heap_B=203796
+mem_heap_extra_B=43948
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=39
 #-----------
-time=9165
-mem_heap_B=357764
-mem_heap_extra_B=87932
+time=2943
+mem_heap_B=229904
+mem_heap_extra_B=48176
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 229904 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n2: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 7992 0x4006187: allocate (new_allocator.h:151)
+  n1: 7992 0x4006187: allocate (alloc_traits.h:614)
+   n1: 7992 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 7992 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 7992 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 7992 0x4006187: vector (stl_vector.h:633)
+       n1: 7992 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 7992 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 7992 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 7992 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 7992 0x4005255: vector (stl_vector.h:636)
+            n1: 7992 0x4005255: Formula (solver.cpp:18)
+             n2: 7992 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 7992 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+               n0: 7992 0x4002FF6: main (solver.cpp:367)
+              n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 184 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=40
 #-----------
-time=9365
-mem_heap_B=397348
-mem_heap_extra_B=111020
+time=3003
+mem_heap_B=228016
+mem_heap_extra_B=44368
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=41
 #-----------
-time=9565
-mem_heap_B=349756
-mem_heap_extra_B=87876
+time=3063
+mem_heap_B=225376
+mem_heap_extra_B=39088
 mem_stacks_B=0
-heap_tree=detailed
-n9: 349756 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 72048 0x4004D27: allocate (new_allocator.h:151)
-  n1: 72048 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 72048 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 72048 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n3: 72048 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-        n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 40000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 40000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 40000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 40000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 40000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 16000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 27784 0x4004D57: allocate (new_allocator.h:151)
-  n1: 27784 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 27784 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 27784 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 27784 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 27784 0x4004D57: vector (stl_vector.h:633)
-       n1: 27784 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 27784 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 27784 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 27784 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 27784 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 27784 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 3784 in 3 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=42
 #-----------
-time=9765
-mem_heap_B=311332
-mem_heap_extra_B=67108
+time=3123
+mem_heap_B=222800
+mem_heap_extra_B=33936
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=43
 #-----------
-time=9965
-mem_heap_B=359164
-mem_heap_extra_B=90732
+time=3183
+mem_heap_B=198660
+mem_heap_extra_B=33676
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=44
 #-----------
-time=10165
-mem_heap_B=397316
-mem_heap_extra_B=110956
+time=3243
+mem_heap_B=200492
+mem_heap_extra_B=37340
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 200492 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n2: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 2584 0x4006187: allocate (new_allocator.h:151)
+  n1: 2584 0x4006187: allocate (alloc_traits.h:614)
+   n1: 2584 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 2584 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 2584 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 2584 0x4006187: vector (stl_vector.h:633)
+       n1: 2584 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 2584 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 2584 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 2584 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 2584 0x4005255: vector (stl_vector.h:636)
+            n1: 2584 0x4005255: Formula (solver.cpp:18)
+             n2: 2584 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 2584 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+               n0: 2584 0x4002FF6: main (solver.cpp:367)
+              n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 180 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=45
 #-----------
-time=10365
-mem_heap_B=284860
-mem_heap_extra_B=78124
+time=3303
+mem_heap_B=202964
+mem_heap_extra_B=42284
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=46
 #-----------
-time=10565
-mem_heap_B=316412
-mem_heap_extra_B=77268
+time=3363
+mem_heap_B=205912
+mem_heap_extra_B=48192
 mem_stacks_B=0
-heap_tree=detailed
-n9: 316412 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 48000 0x4004D27: allocate (new_allocator.h:151)
-  n1: 48000 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 48000 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n2: 48000 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n0: 0 in 4 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 36000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 36000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 36000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 36000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n7: 36000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n2: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n2: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 4000 0x4003560: main (solver.cpp:377)
-       n0: 4000 0x4003570: main (solver.cpp:377)
-      n1: 4000 0x4005FD3: Formula (solver.cpp:34)
-       n1: 4000 0x4005FD3: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n1: 4000 0x4006000: Formula (solver.cpp:36)
-       n1: 4000 0x4006000: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n1: 4000 0x4006014: Formula (solver.cpp:37)
-       n1: 4000 0x4006014: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 4000 0x4003585: main (solver.cpp:377)
-      n0: 0 in 9 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n2: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n2: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n2: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 4000 0x4003512: main (solver.cpp:372)
-           n0: 4000 0x400354D: main (solver.cpp:373)
- n1: 22488 0x4004D57: allocate (new_allocator.h:151)
-  n1: 22488 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 22488 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 22488 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 22488 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 22488 0x4004D57: vector (stl_vector.h:633)
-       n1: 22488 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 22488 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 22488 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 22488 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 22488 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 22488 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 6488 0x4005FEC: Formula (solver.cpp:35)
-              n1: 6488 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 6488 0x4003585: main (solver.cpp:377)
-             n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=47
 #-----------
-time=10765
-mem_heap_B=398064
-mem_heap_extra_B=96480
+time=3423
+mem_heap_B=228296
+mem_heap_extra_B=44928
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=48
 #-----------
-time=10965
-mem_heap_B=349428
-mem_heap_extra_B=87220
+time=3483
+mem_heap_B=226368
+mem_heap_extra_B=41072
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=49
 #-----------
-time=11165
-mem_heap_B=314188
-mem_heap_extra_B=72820
+time=3543
+mem_heap_B=225208
+mem_heap_extra_B=38752
 mem_stacks_B=0
-heap_tree=empty
+heap_tree=detailed
+n10: 225208 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n2: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 3296 0x4006187: allocate (new_allocator.h:151)
+  n1: 3296 0x4006187: allocate (alloc_traits.h:614)
+   n1: 3296 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 3296 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 3296 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 3296 0x4006187: vector (stl_vector.h:633)
+       n1: 3296 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 3296 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 3296 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 3296 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 3296 0x4005255: vector (stl_vector.h:636)
+            n1: 3296 0x4005255: Formula (solver.cpp:18)
+             n2: 3296 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 3296 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+               n0: 3296 0x4002FF6: main (solver.cpp:367)
+              n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 184 in 9 places, all below massif's threshold (1.00%)
 #-----------
 snapshot=50
 #-----------
-time=11215
-mem_heap_B=402216
-mem_heap_extra_B=104784
+time=3585
+mem_heap_B=224648
+mem_heap_extra_B=37632
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=51
 #-----------
-time=11265
-mem_heap_B=349284
-mem_heap_extra_B=86932
+time=3627
+mem_heap_B=224048
+mem_heap_extra_B=36432
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=52
 #-----------
-time=11315
-mem_heap_B=314548
-mem_heap_extra_B=73540
+time=3669
+mem_heap_B=223176
+mem_heap_extra_B=34688
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=53
 #-----------
-time=11365
-mem_heap_B=400216
-mem_heap_extra_B=100784
+time=3711
+mem_heap_B=222184
+mem_heap_extra_B=32704
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=54
 #-----------
-time=11415
-mem_heap_B=352404
-mem_heap_extra_B=93172
+time=3753
+mem_heap_B=223096
+mem_heap_extra_B=34528
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=55
 #-----------
-time=11465
-mem_heap_B=311588
-mem_heap_extra_B=67620
+time=3795
+mem_heap_B=222064
+mem_heap_extra_B=32464
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=56
 #-----------
-time=11515
-mem_heap_B=360996
-mem_heap_extra_B=94396
+time=3837
+mem_heap_B=199780
+mem_heap_extra_B=35916
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=57
 #-----------
-time=11565
-mem_heap_B=391820
-mem_heap_extra_B=99964
+time=3879
+mem_heap_B=201364
+mem_heap_extra_B=39084
 mem_stacks_B=0
-heap_tree=detailed
-n9: 391820 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 96096 0x4004D27: allocate (new_allocator.h:151)
-  n1: 96096 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 96096 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 96096 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n4: 96096 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
-        n0: 0 in 1 place, below massif's threshold (1.00%)
-      n1: 24048 0x40059BA: Formula (solver.cpp:35)
-       n1: 24048 0x40059BA: is_sat (solver.cpp:297)
-        n2: 24048 0x40059BA: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-         n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-          n0: 24048 0x4003585: main (solver.cpp:377)
-         n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 2 places, all below massif's threshold (1.00%)
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
-  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
-   n1: 73728 0x40108E3: call_init (dl-init.c:120)
-    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
-     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
-      n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 52000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 52000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 52000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 52000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 52000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 28000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 33800 0x4004D57: allocate (new_allocator.h:151)
-  n1: 33800 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 33800 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 33800 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 33800 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 33800 0x4004D57: vector (stl_vector.h:633)
-       n1: 33800 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 33800 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 33800 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 33800 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 33800 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n4: 33800 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8008 0x40058B3: Formula (solver.cpp:35)
-              n2: 8008 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-               n1: 8008 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-                n0: 8008 0x4003585: main (solver.cpp:377)
-               n0: 0 in 1 place, below massif's threshold (1.00%)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 1792 in 2 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+heap_tree=empty
 #-----------
 snapshot=58
 #-----------
-time=11615
-mem_heap_B=279076
-mem_heap_extra_B=66556
+time=3921
+mem_heap_B=201956
+mem_heap_extra_B=40268
 mem_stacks_B=0
 heap_tree=empty
 #-----------
 snapshot=59
 #-----------
-time=11665
-mem_heap_B=358156
-mem_heap_extra_B=88716
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=60
-#-----------
-time=11715
-mem_heap_B=396868
-mem_heap_extra_B=110060
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=61
-#-----------
-time=11765
-mem_heap_B=284364
-mem_heap_extra_B=77132
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=62
-#-----------
-time=11815
-mem_heap_B=354932
-mem_heap_extra_B=82268
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=63
-#-----------
-time=11865
-mem_heap_B=406024
-mem_heap_extra_B=112400
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=64
-#-----------
-time=11915
-mem_heap_B=285676
-mem_heap_extra_B=79756
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=65
-#-----------
-time=11965
-mem_heap_B=317276
-mem_heap_extra_B=78996
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=66
-#-----------
-time=12015
-mem_heap_B=402672
-mem_heap_extra_B=105696
-mem_stacks_B=0
-heap_tree=empty
-#-----------
-snapshot=67
-#-----------
-time=12065
-mem_heap_B=348716
-mem_heap_extra_B=85796
+time=3963
+mem_heap_B=202972
+mem_heap_extra_B=42300
 mem_stacks_B=0
 heap_tree=detailed
-n9: 348716 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
- n1: 73728 0x49268F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+n10: 202972 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
   n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
    n1: 73728 0x40108E3: call_init (dl-init.c:120)
     n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
      n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
       n1: 73728 0x2: ???
-       n1: 73728 0x1FFEFFFDCA: ???
-        n1: 73728 0x1FFEFFFDD3: ???
-         n0: 73728 0x1FFEFFFDE1: ???
- n1: 72048 0x4004D27: allocate (new_allocator.h:151)
-  n1: 72048 0x4004D27: allocate (alloc_traits.h:614)
-   n1: 72048 0x4004D27: _M_allocate (stl_vector.h:387)
-    n1: 72048 0x4004D27: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1910)
-     n3: 72048 0x4004D27: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-      n2: 48000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-       n0: 24000 0x4003560: main (solver.cpp:377)
-       n0: 24000 0x4003570: main (solver.cpp:377)
-      n1: 24048 0x40058B3: Formula (solver.cpp:35)
-       n2: 24048 0x40058B3: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:322)
-        n1: 24048 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-         n0: 24048 0x4003585: main (solver.cpp:377)
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005237: allocate (new_allocator.h:151)
+  n1: 24000 0x4005237: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005237: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005237: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005237: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005237: vector (stl_vector.h:633)
+       n1: 24000 0x4005237: Formula (solver.cpp:18)
+        n2: 24000 0x4005237: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 24000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 24000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 5064 0x4006187: allocate (new_allocator.h:151)
+  n1: 5064 0x4006187: allocate (alloc_traits.h:614)
+   n1: 5064 0x4006187: _M_allocate (stl_vector.h:387)
+    n1: 5064 0x4006187: _M_create_storage (stl_vector.h:405)
+     n1: 5064 0x4006187: _Vector_base (stl_vector.h:341)
+      n1: 5064 0x4006187: vector (stl_vector.h:633)
+       n1: 5064 0x4006187: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
+        n1: 5064 0x4006187: std::vector<int, std::allocator<int> >* std::__do_uninit_copy<__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*>(__gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, __gnu_cxx::__normal_iterator<std::vector<int, std::allocator<int> > const*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > >, std::vector<int, std::allocator<int> >*) (stl_uninitialized.h:145)
+         n1: 5064 0x4005255: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
+          n1: 5064 0x4005255: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
+           n1: 5064 0x4005255: vector (stl_vector.h:636)
+            n1: 5064 0x4005255: Formula (solver.cpp:18)
+             n2: 5064 0x4005255: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+              n1: 5064 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+               n0: 5064 0x4002FF6: main (solver.cpp:367)
+              n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 180 in 9 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=60
+#-----------
+time=4005
+mem_heap_B=202876
+mem_heap_extra_B=42108
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=61
+#-----------
+time=4047
+mem_heap_B=203844
+mem_heap_extra_B=44044
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=62
+#-----------
+time=4089
+mem_heap_B=204876
+mem_heap_extra_B=46108
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=63
+#-----------
+time=4131
+mem_heap_B=229888
+mem_heap_extra_B=48144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=64
+#-----------
+time=4173
+mem_heap_B=228400
+mem_heap_extra_B=45136
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=65
+#-----------
+time=4215
+mem_heap_B=227360
+mem_heap_extra_B=43056
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=66
+#-----------
+time=4257
+mem_heap_B=225992
+mem_heap_extra_B=40320
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=67
+#-----------
+time=4299
+mem_heap_B=225128
+mem_heap_extra_B=38592
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=68
+#-----------
+time=4341
+mem_heap_B=224080
+mem_heap_extra_B=36496
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=69
+#-----------
+time=4383
+mem_heap_B=223312
+mem_heap_extra_B=34960
+mem_stacks_B=0
+heap_tree=detailed
+n9: 223312 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x492A8F6: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35)
+  n1: 73728 0x40107CE: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x40108E3: call_init (dl-init.c:120)
+    n1: 73728 0x40108E3: _dl_init (dl-init.c:121)
+     n1: 73728 0x402D39F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x2: ???
+       n1: 73728 0x1FFEFFFDB6: ???
+        n1: 73728 0x1FFEFFFDBF: ???
+         n0: 73728 0x1FFEFFFDCD: ???
+ n1: 48000 0x4005342: allocate (new_allocator.h:151)
+  n1: 48000 0x4005342: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005342: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005342: _M_realloc_append<std::vector<int, std::allocator<int> > > (vector.tcc:572)
+     n1: 48000 0x4005342: emplace_back<std::vector<int, std::allocator<int> > > (vector.tcc:123)
+      n1: 48000 0x4005342: push_back (stl_vector.h:1434)
+       n2: 48000 0x4005342: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:312)
+        n1: 48000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+         n0: 48000 0x4002FF6: main (solver.cpp:367)
         n0: 0 in 1 place, below massif's threshold (1.00%)
-      n0: 0 in 3 places, all below massif's threshold (1.00%)
- n1: 48000 0x4006818: allocate (new_allocator.h:151)
-  n1: 48000 0x4006818: allocate (alloc_traits.h:614)
-   n1: 48000 0x4006818: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x4006818: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
-     n1: 48000 0x4004753: resize (stl_vector.h:1146)
-      n2: 48000 0x4004753: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:117)
-       n0: 24000 0x4003512: main (solver.cpp:372)
-       n0: 24000 0x400354D: main (solver.cpp:373)
- n1: 48000 0x400697D: allocate (new_allocator.h:151)
-  n1: 48000 0x400697D: allocate (alloc_traits.h:614)
-   n1: 48000 0x400697D: _M_allocate (stl_vector.h:387)
-    n1: 48000 0x400697D: void std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_realloc_append<std::vector<int, std::allocator<int> > const&>(std::vector<int, std::allocator<int> > const&) (vector.tcc:572)
-     n1: 48000 0x4005719: push_back (stl_vector.h:1427)
-      n2: 48000 0x4005719: check_difference(Formula, std::vector<int, std::allocator<int> >, SATSolverDPLL&) (solver.cpp:318)
-       n1: 48000 0x400602E: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-        n0: 48000 0x4003585: main (solver.cpp:377)
-       n0: 0 in 1 place, below massif's threshold (1.00%)
- n1: 40000 0x4003BC6: allocate (new_allocator.h:151)
-  n1: 40000 0x4003BC6: allocate (alloc_traits.h:614)
-   n1: 40000 0x4003BC6: _M_allocate (stl_vector.h:387)
-    n1: 40000 0x4003BC6: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<int const*, std::vector<int> > > (stl_vector.h:1910)
-     n4: 40000 0x4003BC6: std::vector<int, std::allocator<int> >::operator=(std::vector<int, std::allocator<int> > const&) [clone .isra.0] (vector.tcc:238)
-      n0: 16000 in 12 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D01: Formula::Formula(Formula const&) (solver.cpp:34)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D19: Formula::Formula(Formula const&) (solver.cpp:36)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
-      n1: 8000 0x4006D25: Formula::Formula(Formula const&) (solver.cpp:37)
-       n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 26744 0x4004D57: allocate (new_allocator.h:151)
-  n1: 26744 0x4004D57: allocate (alloc_traits.h:614)
-   n1: 26744 0x4004D57: _M_allocate (stl_vector.h:387)
-    n1: 26744 0x4004D57: _M_create_storage (stl_vector.h:405)
-     n1: 26744 0x4004D57: _Vector_base (stl_vector.h:341)
-      n1: 26744 0x4004D57: vector (stl_vector.h:633)
-       n1: 26744 0x4004D57: _Construct<std::vector<int>, const std::vector<int, std::allocator<int> >&> (stl_construct.h:133)
-        n1: 26744 0x4004D57: __do_uninit_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:145)
-         n1: 26744 0x4004D57: uninitialized_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*> (stl_uninitialized.h:266)
-          n1: 26744 0x4004D57: __uninitialized_copy_a<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, __gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > >, std::vector<int>*, std::vector<int> > (stl_uninitialized.h:637)
-           n1: 26744 0x4004D57: _M_allocate_and_copy<__gnu_cxx::__normal_iterator<const std::vector<int>*, std::vector<std::vector<int> > > > (stl_vector.h:1912)
-            n3: 26744 0x4004D57: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::operator=(std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&) [clone .isra.0] (vector.tcc:238)
-             n2: 16000 0x4006D0D: Formula::Formula(Formula const&) (solver.cpp:35)
-              n0: 8000 0x4003560: main (solver.cpp:377)
-              n0: 8000 0x4003570: main (solver.cpp:377)
-             n1: 8000 0x4005FEC: Formula (solver.cpp:35)
-              n1: 8000 0x4005FEC: check_equivalence(Formula, Formula, SATSolverDPLL&) (solver.cpp:348)
-               n0: 8000 0x4003585: main (solver.cpp:377)
-             n0: 2744 in 3 places, all below massif's threshold (1.00%)
- n1: 24000 0x40065C3: allocate (new_allocator.h:151)
-  n1: 24000 0x40065C3: allocate (alloc_traits.h:614)
-   n1: 24000 0x40065C3: _M_allocate (stl_vector.h:387)
-    n1: 24000 0x40065C3: _M_create_storage (stl_vector.h:405)
-     n1: 24000 0x40065C3: _Vector_base (stl_vector.h:341)
-      n1: 24000 0x40065C3: vector (stl_vector.h:601)
-       n3: 24000 0x40065C3: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
-        n1: 8000 0x400455A: assign (stl_vector.h:876)
-         n1: 8000 0x400455A: recalculate_stats (solver.cpp:42)
-          n1: 8000 0x400455A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x4004573: assign (stl_vector.h:876)
-         n1: 8000 0x4004573: recalculate_stats (solver.cpp:43)
-          n1: 8000 0x4004573: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
-        n1: 8000 0x400458C: assign (stl_vector.h:876)
-         n1: 8000 0x400458C: recalculate_stats (solver.cpp:44)
-          n1: 8000 0x400458C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:162)
-           n0: 8000 in 2 places, all below massif's threshold (1.00%)
- n1: 16000 0x4006BEB: allocate (new_allocator.h:151)
-  n1: 16000 0x4006BEB: allocate (alloc_traits.h:614)
-   n1: 16000 0x4006BEB: _M_allocate (stl_vector.h:387)
-    n1: 16000 0x4006BEB: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
-     n1: 16000 0x40044E9: emplace_back<int> (vector.tcc:123)
-      n1: 16000 0x40044E9: push_back (stl_vector.h:1434)
-       n2: 16000 0x40044E9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:144)
-        n0: 8000 0x4003512: main (solver.cpp:372)
-        n0: 8000 0x400354D: main (solver.cpp:373)
- n0: 196 in 12 places, all below massif's threshold (1.00%)
+ n1: 48000 0x4005E78: allocate (new_allocator.h:151)
+  n1: 48000 0x4005E78: allocate (alloc_traits.h:614)
+   n1: 48000 0x4005E78: _M_allocate (stl_vector.h:387)
+    n1: 48000 0x4005E78: std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >::_M_default_append(unsigned long) (vector.tcc:845)
+     n1: 48000 0x4004153: resize (stl_vector.h:1146)
+      n2: 48000 0x4004153: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:106)
+       n0: 24000 0x4002F84: main (solver.cpp:358)
+       n0: 24000 0x4002FC2: main (solver.cpp:359)
+ n1: 24000 0x4005C23: allocate (new_allocator.h:151)
+  n1: 24000 0x4005C23: allocate (alloc_traits.h:614)
+   n1: 24000 0x4005C23: _M_allocate (stl_vector.h:387)
+    n1: 24000 0x4005C23: _M_create_storage (stl_vector.h:405)
+     n1: 24000 0x4005C23: _Vector_base (stl_vector.h:341)
+      n1: 24000 0x4005C23: vector (stl_vector.h:601)
+       n3: 24000 0x4005C23: std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) (vector.tcc:278)
+        n1: 8000 0x4003F5A: assign (stl_vector.h:876)
+         n1: 8000 0x4003F5A: recalculate_stats (solver.cpp:31)
+          n2: 8000 0x4003F5A: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F73: assign (stl_vector.h:876)
+         n1: 8000 0x4003F73: recalculate_stats (solver.cpp:32)
+          n2: 8000 0x4003F73: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+        n1: 8000 0x4003F8C: assign (stl_vector.h:876)
+         n1: 8000 0x4003F8C: recalculate_stats (solver.cpp:33)
+          n2: 8000 0x4003F8C: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:151)
+           n0: 4000 0x4002F84: main (solver.cpp:358)
+           n0: 4000 0x4002FC2: main (solver.cpp:359)
+ n1: 16000 0x400606B: allocate (new_allocator.h:151)
+  n1: 16000 0x400606B: allocate (alloc_traits.h:614)
+   n1: 16000 0x400606B: _M_allocate (stl_vector.h:387)
+    n1: 16000 0x400606B: void std::vector<int, std::allocator<int> >::_M_realloc_append<int>(int&&) (vector.tcc:572)
+     n1: 16000 0x4003EE9: emplace_back<int> (vector.tcc:123)
+      n1: 16000 0x4003EE9: push_back (stl_vector.h:1434)
+       n2: 16000 0x4003EE9: readCNF(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) (solver.cpp:133)
+        n0: 8000 0x4002F84: main (solver.cpp:358)
+        n0: 8000 0x4002FC2: main (solver.cpp:359)
+ n1: 4000 0x4005192: allocate (new_allocator.h:151)
+  n1: 4000 0x4005192: allocate (alloc_traits.h:614)
+   n1: 4000 0x4005192: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x4005192: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x4005192: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x4005192: vector (stl_vector.h:633)
+       n1: 4000 0x4005192: Formula (solver.cpp:18)
+        n2: 4000 0x4005192: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051C7: allocate (new_allocator.h:151)
+  n1: 4000 0x40051C7: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051C7: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051C7: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051C7: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051C7: vector (stl_vector.h:633)
+       n1: 4000 0x40051C7: Formula (solver.cpp:18)
+        n2: 4000 0x40051C7: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4000 0x40051FC: allocate (new_allocator.h:151)
+  n1: 4000 0x40051FC: allocate (alloc_traits.h:614)
+   n1: 4000 0x40051FC: _M_allocate (stl_vector.h:387)
+    n1: 4000 0x40051FC: _M_create_storage (stl_vector.h:405)
+     n1: 4000 0x40051FC: _Vector_base (stl_vector.h:341)
+      n1: 4000 0x40051FC: vector (stl_vector.h:633)
+       n1: 4000 0x40051FC: Formula (solver.cpp:18)
+        n2: 4000 0x40051FC: check_difference(Formula const&, std::vector<int, std::allocator<int> > const&, SATSolverDPLL&) (solver.cpp:296)
+         n1: 4000 0x4005923: check_equivalence(Formula const&, Formula const&, SATSolverDPLL&) (solver.cpp:334)
+          n0: 4000 0x4002FF6: main (solver.cpp:367)
+         n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 1584 in 10 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=70
+#-----------
+time=4425
+mem_heap_B=222600
+mem_heap_extra_B=33536
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=71
+#-----------
+time=4467
+mem_heap_B=198380
+mem_heap_extra_B=33116
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=72
+#-----------
+time=4509
+mem_heap_B=199884
+mem_heap_extra_B=36124
+mem_stacks_B=0
+heap_tree=empty
