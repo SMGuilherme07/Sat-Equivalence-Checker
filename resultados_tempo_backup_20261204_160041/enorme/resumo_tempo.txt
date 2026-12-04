@@ -1,0 +1,8 @@
+Repeticoes: 51
+Minimo (s): 0.023125465
+Primeiro quartil (s): 0.023384628
+Mediana (s): 0.023643515
+Media (s): 0.024297994
+Terceiro quartil (s): 0.024830503
+Maximo (s): 0.029687729
+Desvio-padrao amostral (s): 0.001391815
